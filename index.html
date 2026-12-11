@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://asal-bagheran.ir/"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:locale" content="fa_IR"><meta property="og:title" content="عسل باقران بیرجند | عسل طبیعی، ارده، عرقیجات"><meta property="og:image" content="https://asal-bagheran.ir/images/honey-wall.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"عسل باقران","url":"https://asal-bagheran.ir/","address":{"@type":"PostalAddress","streetAddress":"نبش چهارراه استادیوم، نبش مفتح ۳۶","addressLocality":"بیرجند","addressRegion":"خراسان جنوبی","addressCountry":"IR"},"telephone":"+989153620784","areaServed":"IR"}</script>
 <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='dark'&&t!=='light')t='light';document.documentElement.dataset.theme=t})()</script>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Noto+Nastaliq+Urdu:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Lalezar&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{color-scheme:light;--g:#E9A21B;--g2:#B8620A;--ink:#3A2210;--c:#FFF7E4;--b:#F0DDB0;--m:#8A6E52;
@@ -19,7 +19,7 @@
 --glass:rgba(255,255,255,.07);--glass-b:rgba(255,255,255,.16);--glass-sh:0 8px 30px rgba(0,0,0,.4);--gl:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.04));
 --soft:rgba(233,162,27,.18);--field:rgba(255,255,255,.08);--solid:#2A1D12;--hdr:rgba(21,14,8,.78);--dock:rgba(28,19,11,.8);--sheet:rgba(38,26,15,.92);--sheet-b:rgba(255,255,255,.18);
 --btn:#E9A21B;--btn-t:#2A1608;--hero1:#7A4A0C;--hero2:#4A2B08;--bg1:rgba(233,162,27,.2);--bg2:rgba(184,98,10,.2);--foot:#0E0905;--toast:rgba(60,40,20,.94);--hex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34zM28 100L0 84V50M56 84L28 100' fill='none' stroke='%23fff' stroke-opacity='.1' stroke-width='2'/%3E%3C/svg%3E")}
-body{font-family:Vazirmatn,Tahoma,sans-serif;background:radial-gradient(60% 40% at 10% 0,var(--bg1),transparent),radial-gradient(50% 40% at 100% 25%,var(--bg2),transparent),var(--c);background-attachment:fixed;color:var(--ink);line-height:1.9;text-align:center;padding-bottom:104px}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--c);color:var(--ink);line-height:1.9;text-align:center;padding-bottom:104px}
 a{color:inherit;text-decoration:none}button,input,select{font-family:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--g2);outline-offset:2px}
 .wrap{max-width:1200px;margin:auto;padding:0 16px}
@@ -211,15 +211,6 @@ footer{background:var(--foot);color:#FFE9A8;margin-top:50px;padding:28px 16px;fo
 .rs{direction:ltr;display:inline-flex;flex-direction:row-reverse}.rs button{background:none;border:0;font-size:28px;color:#bbb;padding:0 2px}.rs button.on,.rs button:hover,.rs button:hover~button{color:#E9A21B}
 .fm{display:grid;gap:2px;grid-template-columns:1fr 1fr}.fm .w{grid-column:1/-1}
 
-#wall{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#0a0603;pointer-events:none}
-#wall .wi{position:absolute;left:50%;top:50%;width:max(108vw,192vh);aspect-ratio:1672/941;transform:translate(-50%,-50%);background:url(images/honey-wall.jpg) center/100% 100%}
-#wall:after{content:"";position:absolute;inset:0}
-[data-theme=light] #wall:after{background:radial-gradient(ellipse 72% 82% at 50% 46%,rgba(255,247,228,.97) 48%,rgba(255,247,228,.3) 100%)}
-[data-theme=dark] #wall:after{background:rgba(0,0,0,.18)}
-.dr{position:absolute;width:2.87%;aspect-ratio:48/64;translate:-50% -50%;left:var(--dx);top:var(--dy);background:var(--im) center/100% 100%;mix-blend-mode:lighten;transform-origin:50% 0;opacity:0;animation:drip var(--du,7s) cubic-bezier(.4,0,.8,.6) var(--dl,0s) infinite;will-change:transform,opacity}
-@keyframes drip{0%{transform:translateY(0) scaleY(.7);opacity:0}6%{opacity:1}25%{transform:translateY(2vh) scaleY(1.2)}100%{transform:translateY(55vh) scaleY(1.7);opacity:0}}
-@media(max-aspect-ratio:1/1){#wall .wi{width:max(100vw,66vh);aspect-ratio:1100/1672;background-image:url(images/honey-wall-m.jpg)}.dr{left:var(--mx);top:var(--my);width:7.75%}.dr.dn{display:none}}
-@media(prefers-reduced-motion:reduce){.dr{display:none}}
 .hero{position:relative;margin:0 0 30px;color:#FFF3D6}
 .hs-s{position:absolute;top:6px;left:50%;width:min(88vw,900px);height:410px;margin-left:calc(min(88vw,900px)/-2);border-radius:26px;padding:16px;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:10px;background:linear-gradient(145deg,var(--a),var(--b)),var(--bg) center/cover;border:1px solid rgba(255,210,90,.35);box-shadow:0 24px 44px #000a;transition:transform .8s cubic-bezier(.22,.8,.24,1),opacity .6s;will-change:transform,opacity}
 .s0{--a:rgba(120,66,8,.78);--b:rgba(12,7,3,.72);--bg:url(images/bg-1.jpg)}
@@ -268,12 +259,7 @@ footer a{color:#FFD25A}
 @keyframes dpl{50%{transform:scaleY(1.14)}}
 .hs-d i,.hs-d i.on{border-radius:0;width:11px;height:12px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.hs-d i.on{width:14px;height:16px}
 /* ۶ پس‌زمینه زنده */
-#wall .wi{animation:wb 7s ease-in-out infinite}@keyframes wb{50%{filter:brightness(1.15) saturate(1.12)}}
-#wall:before{content:"";position:absolute;inset:0;z-index:1;mix-blend-mode:screen;background:linear-gradient(105deg,transparent 40%,rgba(255,215,110,.2) 50%,transparent 60%) 150% 0/250% 100%;animation:shn 9s linear infinite}
 @keyframes shn{to{background-position:-50% 0}}
-.dr{width:1.1%;aspect-ratio:.72;mix-blend-mode:normal;border-radius:50% 50% 50% 50%/38% 38% 62% 62%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.75) 0 10%,transparent 28%),linear-gradient(#FFD25A,#D8860B);box-shadow:0 0 8px #F6B72Baa}
-@media(max-aspect-ratio:1/1){.dr{width:3.2%}.dr:first-child{display:none}}
-@media(prefers-reduced-motion:reduce){#wall .wi,#wall:before,.dp{animation:none}}
 
 /* ===== نسخه ۱۲ ===== */
 *{-webkit-tap-highlight-color:transparent}
@@ -310,10 +296,8 @@ button:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:none}
 .hq.l{margin-left:-.27em}.hq.r{margin-left:.07em}
 /* حالت روز (پیش‌فرض) */
 :root{--hexl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34zM28 100L0 84V50M56 84L28 100' fill='none' stroke='%23E9A21B' stroke-opacity='.2' stroke-width='2'/%3E%3C/svg%3E");--glass:rgba(255,255,255,.72);--glass-b:rgba(240,200,120,.55)}
-[data-theme=light] #wall:after{background:radial-gradient(ellipse 72% 82% at 50% 46%,rgba(255,243,214,.93) 42%,rgba(255,226,160,.18) 100%)}
 /* حالت شب: عسلی ملایم */
 :root[data-theme=dark]{--c:#2E2012;--ink:#FBEBCB;--m:#D2B78F;--glass:rgba(255,205,120,.09);--glass-b:rgba(255,215,140,.2);--gl:linear-gradient(145deg,rgba(255,215,140,.18),rgba(255,215,140,.05));--soft:rgba(233,162,27,.2);--field:rgba(255,215,140,.1);--solid:#4B3219;--hdr:rgba(74,46,18,.86);--dock:rgba(74,46,18,.9);--sheet:rgba(84,56,26,.96);--sheet-b:rgba(255,215,140,.25);--foot:#3A2713;--toast:rgba(84,56,26,.96);--bg1:rgba(233,162,27,.22);--bg2:rgba(184,98,10,.22)}
-[data-theme=dark] #wall:after{background:rgba(96,56,14,.3)}
 /* وضعیت موجودی */
 .sk{display:inline-flex;align-items:center;gap:6px;align-self:center;font-size:12px;font-weight:700;line-height:1.7;padding:0 10px;border-radius:99px;border:1px solid}
 .sk.lg{font-size:14px;padding:2px 14px;margin-bottom:8px}
@@ -346,14 +330,73 @@ button:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:none}
 @media(prefers-reduced-motion:reduce){.sk i{animation:none}}
 .lt{font-family:Vazirmatn,Tahoma,sans-serif!important;font-weight:800;font-size:20px;line-height:1.4;padding:0;color:#F6B72B}
 .logo.cv .lt{display:none}#lgc{display:block}
+
+/* ===== نسخه ۱۳: سبک، بدون حاشیه، رنگ جدید ===== */
+*{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html,body{max-width:100%}body{overflow-x:clip}
+/* رنگ روز (پیش‌فرض): کرم عسلی */
+:root,:root[data-theme=light]{--c:#FFF4D8;--ink:#3A2210;--m:#7D6347;--g2:#B05A08;--b:#EFD9A0;
+--glass:#FFFBF0;--glass-b:#F0D99C;--glass-sh:0 4px 14px rgba(176,90,8,.12);--gl:linear-gradient(145deg,#FFFDF6,#FFEFC2);
+--soft:#FFE8AE;--field:#FFFFFF;--solid:#FFFFFF;--hdr:#3A2210;--dock:#3A2210;--sheet:#FFFBF0;--sheet-b:#F0D99C;
+--btn:#3A2210;--btn-t:#FFE9A8;--foot:#3A2210;--toast:#3A2210}
+/* رنگ شب: قهوه‌ای عمیق با طلایی */
+:root[data-theme=dark]{--c:#1C140D;--ink:#F8ECD2;--m:#CDB58E;--g2:#F2B544;--b:#4A3822;
+--glass:#2A1F14;--glass-b:#4A3822;--glass-sh:0 4px 14px rgba(0,0,0,.4);--gl:linear-gradient(145deg,#33261A,#261A10);
+--soft:#43301A;--field:#33261A;--solid:#3A2B1C;--hdr:#241709;--dock:#241709;--sheet:#2E2217;--sheet-b:#4A3822;
+--btn:#E9A21B;--btn-t:#2A1608;--foot:#130D07;--toast:#3A2B1C}
+.or{display:none}
+.top{background:var(--soft);padding:5px 8px}
+.bee{animation:none}
+header{box-shadow:0 2px 8px rgba(0,0,0,.25)}
+/* لوگو */
+.logo{display:flex;align-items:center;gap:9px;min-width:0}
+.logo .lg-e{width:40px;height:45px;flex:none;filter:drop-shadow(0 2px 3px rgba(0,0,0,.4))}
+.lw{display:flex;flex-direction:column;align-items:center;line-height:1}
+.lw b{font-family:Lalezar,Vazirmatn,Tahoma,sans-serif;font-weight:400;font-size:28px;line-height:1.1;white-space:nowrap;background:linear-gradient(180deg,#FFF3B8 0%,#F6B72B 58%,#E08A10 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.lw small{display:flex;align-items:center;gap:5px;font-family:Lalezar,Vazirmatn,Tahoma,sans-serif;font-size:13px;line-height:1.3;color:#FFE9A8;letter-spacing:2px;margin-top:1px}
+.lw small:before,.lw small:after{content:"";width:13px;height:2px;border-radius:2px;background:#F6B72B}
+/* بدون حاشیه */
+.wrap{padding:0 14px}
+.rowx{margin:0 -14px;padding:10px 14px 18px;scroll-padding-inline:14px}
+.sale{margin:20px -14px 6px;border-radius:0;border-width:1px 0;padding:14px 14px 16px}
+.sale-g{margin:0 -14px;padding:4px 14px 8px;scroll-padding-inline:14px}
+.sale-h{flex-wrap:wrap}
+@media(min-width:700px){.sale{margin:22px 0 6px;border-width:1px;border-radius:26px}.sale-g{margin:0;padding:4px 0 6px}.rowx{margin:0 -2px;padding-inline:2px}}
+.sh{margin:28px 0 8px}
+.fe{gap:12px}.fe div{line-height:1.7;text-align:center}
+.card h3,.sc h3{overflow-wrap:anywhere}
+.bn{left:0;right:0;bottom:0;border-radius:20px 20px 0 0;border-width:1px 0 0;padding:6px 2px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 14px rgba(0,0,0,.25)}
+.bn a{font-size:10.5px;white-space:nowrap;min-width:0}
+body{padding-bottom:84px}
+@media(min-width:901px){body{padding-bottom:0}}
+/* اسلایدر سه‌بعدی: تصویر تمام‌قاب + متن شیشه‌ای */
+.hi3{padding:12px 0 4px}
+.hs{height:360px;perspective:1100px}
+.hs-s{position:absolute;top:4px;left:50%;display:block;width:min(92vw,760px);height:344px;margin-left:calc(min(92vw,760px)/-2);padding:0;border-radius:26px;overflow:hidden;background:linear-gradient(145deg,var(--a),var(--b));border:1px solid rgba(255,210,90,.5);box-shadow:0 10px 22px rgba(0,0,0,.28)}
+.s0{--a:#7a4a0c;--b:#241309}.s1{--a:#2d6a30;--b:#0f240f}.s2{--a:#9a5e06;--b:#2a1503}.s3{--a:#6b3c14;--b:#1d0f05}.s4{--a:#244e9a;--b:#0a1230}
+.hs-s .sb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;max-height:none;max-width:none;border-radius:0;box-shadow:none;transform:none}
+.hs-s:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.04) 30%,rgba(18,9,2,.6) 100%)}
+.hs-s .hs-t{position:absolute;z-index:2;left:12px;right:12px;bottom:12px;top:auto;width:auto;max-height:none;padding:12px 14px 12px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;overflow:hidden;background:linear-gradient(145deg,rgba(255,240,200,.26),rgba(42,22,8,.55));border:1px solid rgba(255,230,160,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 6px 16px rgba(0,0,0,.25);-webkit-backdrop-filter:blur(6px)!important;backdrop-filter:blur(6px)!important}
+.hs-s .hs-t *{text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.hs-t .k{font-size:12px;line-height:1.7}
+.hs-t h1,.hs-t h2{font-size:clamp(17px,4.4vw,26px);line-height:1.5;margin:0}
+.hs-t p{font-size:13px;line-height:1.75;margin:2px 0 6px}
+.hs-t .ch{max-height:none;margin:2px 0 6px;line-height:1.9}
+.hs-t .ch span{font-size:12px;padding:0 10px;margin:2px;background:rgba(255,210,90,.24);border:1px solid rgba(255,210,90,.4)}
+.hs-t>div:last-child{margin-top:4px;gap:6px}
+.hs-t .btn{background:#F6B72B;color:#2A1608;padding:6px 14px;font-size:13px;text-shadow:none}
+.hs-t .btn.gh2{background:rgba(255,255,255,.14);color:#FFF3D6;border:2px solid #FFD25A;padding:4px 12px}
+.ar{background:var(--btn);color:var(--btn-t);border:0}
+.hs-d i{background:rgba(176,90,8,.35)}.hs-d i.on{background:var(--g2)}
+[data-theme=dark] .hs-d i{background:rgba(255,210,90,.35)}[data-theme=dark] .hs-d i.on{background:#FFD25A}
+.im img{transition:none}
 </style>
 </head>
 <body>
-<div id="wall" aria-hidden="true"><div class="wi"><i class="dr" style="--dx:18.7%;--dy:14.3%;--mx:50.5%;--my:14.4%;--im:url(images/drop-a.jpg);--du:6.0s;--dl:0.0s"></i><i class="dr" style="--dx:11.1%;--dy:27.8%;--mx:30%;--my:27.9%;--im:url(images/drop-b.jpg);--du:7.3s;--dl:1.7s"></i><i class="dr" style="--dx:3.8%;--dy:41.4%;--mx:10.2%;--my:41.5%;--im:url(images/drop-c.jpg);--du:8.6s;--dl:3.4s"></i><i class="dr dn" style="--dx:68.4%;--dy:10.1%;--mx:0%;--my:0%;--im:url(images/drop-d.jpg);--du:9.9s;--dl:5.1s"></i><i class="dr dn" style="--dx:74%;--dy:17.2%;--mx:0%;--my:0%;--im:url(images/drop-e.jpg);--du:11.2s;--dl:6.8s"></i><i class="dr" style="--dx:91.8%;--dy:34.2%;--mx:77.8%;--my:34.2%;--im:url(images/drop-f.jpg);--du:12.5s;--dl:8.5s"></i></div></div>
 <div class="top">فروشگاه حضوری: بیرجند<i class="hxb"></i>ارسال به سراسر ایران</div>
 <header>
 <div class="hd">
-<a class="logo" href="#/" aria-label="عسل باقران، صفحه اصلی"><span id="lg"></span><span class="lt" aria-hidden="true">عسل باقران بیرجند</span><canvas id="lgc" hidden aria-hidden="true"></canvas></a>
+<a class="logo" href="#/" aria-label="عسل باقران بیرجند، صفحه اصلی"><svg class="lg-e" viewBox="0 0 60 68" aria-hidden="true"><defs><linearGradient id="lgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE48A"/><stop offset="1" stop-color="#E9A21B"/></linearGradient><clipPath id="lgb"><ellipse cx="30" cy="43" rx="10.5" ry="13"/></clipPath></defs><path d="M30 2 57 17v34L30 66 3 51V17z" fill="url(#lgh)" stroke="#FFF3C4" stroke-width="2" stroke-linejoin="round"/><path d="M30 7 52.5 19.5v29L30 61 7.5 48.5v-29z" fill="none" stroke="#8A4A08" stroke-opacity=".4"/><ellipse cx="21" cy="32" rx="9" ry="5.5" fill="#fff" fill-opacity=".95" stroke="#7A4A0C" stroke-width="1.2" transform="rotate(-28 21 32)"/><ellipse cx="39" cy="32" rx="9" ry="5.5" fill="#fff" fill-opacity=".95" stroke="#7A4A0C" stroke-width="1.2" transform="rotate(28 39 32)"/><ellipse cx="30" cy="43" rx="10.5" ry="13" fill="#3A2210"/><g clip-path="url(#lgb)"><rect x="18" y="36" width="24" height="4" fill="#FFD25A"/><rect x="18" y="44" width="24" height="4" fill="#FFD25A"/><rect x="18" y="52" width="24" height="4" fill="#FFD25A"/></g><circle cx="30" cy="27" r="6" fill="#3A2210"/><circle cx="28" cy="26" r="1.4" fill="#fff"/><circle cx="32" cy="26" r="1.4" fill="#fff"/><path d="M27 22.5 24 16.5M33 22.5 36 16.5" stroke="#3A2210" stroke-width="1.7" stroke-linecap="round"/><path d="M30 56v4.5" stroke="#3A2210" stroke-width="2" stroke-linecap="round"/></svg><span class="lw"><b>عسل باقران</b><small>بیرجند</small></span></a>
 <div class="ics">
 <button class="ib" id="bs" onclick="toggleSearch()" aria-label="جستجو" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
 <button class="ib" onclick="profile()" aria-label="پروفایل"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg></button>
@@ -366,7 +409,7 @@ button:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:none}
 </header>
 <main id="app"></main>
 <footer><b>عسل باقران</b><br>بیرجند، نبش چهارراه استادیوم، نبش مفتح ۳۶<br><a href="tel:09153620784" dir="ltr">۰۹۱۵۳۶۲۰۷۸۴</a><i class="hxb"></i><a href="#/contact">تماس با ما</a><br><small>قیمت‌ها به تومان و با ۲۰٪ تخفیف اعمال‌شده است.</small></footer>
-<nav class="bn" aria-label="ناوبری اصلی"><a href="#/" data-t="home"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg></span>خانه</a><a href="#/cats" data-t="cats"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span>دسته‌بندی</a><a href="#/cart" data-t="cart"><span class="ico" id="bi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><i id="c2"></i></span>سبد خرید</a><a href="#/orders" data-t="orders"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>پیگیری سفارشات</a></nav><div id="ts"></div>
+<nav class="bn" aria-label="ناوبری اصلی"><a href="#/" data-t="home"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg></span>خانه</a><a href="#/cats" data-t="cats"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span>دسته‌بندی</a><a href="#/cart" data-t="cart"><span class="ico" id="bi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><i id="c2"></i></span>سبد خرید</a><a href="#/fav" data-t="fav"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><i id="c3"></i></span>علاقه‌مندی‌ها</a><a href="#/orders" data-t="orders"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>پیگیری سفارشات</a></nav><div id="ts"></div>
 <script>
 const PHOTOS=['h1','h2','h3','h4','h5','h6','h7','h8','h9','h10','h11','h12','h13','h14','h15','h16','h17','h18','h19','h20','h21','h22','h23','h24','h25','h26','h27','h28','h29','h30','h31','h32','h33','a1','a2','a3','a4','a5','a9','q1','q2','q3','q4','q5','q6','q7','q8','q9','q10','q11','q12','q13','q14','q15','q16','q17','q18','q20','q21'];
 const PHONE='';       // شماره واتساپ فروشگاه برای ثبت سفارش، مثل 989151234567
@@ -459,14 +502,14 @@ function oldOrder(){if(!PHONE){alert('برای ثبت سفارش، شماره و
 const sv=p=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>',CHL=sv('<path d="m15 6-6 6 6 6"/>'),CHR=sv('<path d="m9 6 6 6-6 6"/>');
 function scr(b,d){const r=b.parentNode.querySelector('.rowx');r.scrollBy({left:d*r.clientWidth*.8,behavior:'smooth'})}
 const row=k=>{const L=P.filter(p=>p.c==k);return `<div class="sh"><h2>${CATS[k].e} ${CATS[k].n}</h2><a href="#/c/${k}">مشاهده همه</a></div><div class="rw"><button class="nx r" onclick="scr(this,1)" aria-label="قبلی">${CHR}</button><div class="rowx">${L.slice(0,10).map(card).join('')}<a class="more" href="#/c/${k}">${CHL}<span>مشاهده همه<br><small>${fa(L.length)} محصول</small></span></a></div><button class="nx l" onclick="scr(this,-1)" aria-label="بعدی">${CHL}</button></div>`};
-const SL=()=>{const ph=c=>P.find(p=>p.c==c&&PHOTOS.includes(p.id)),B=(h,t)=>`<a class="btn${t?' gh2':''}" href="${h}">`;return [
-[`<div class="bee flt" style="margin:0;width:150px;animation:none">${BEE}</div>`,'عسل طبیعی بیرجند','h1','از کندوی کوهستان تا سفره شما','عسل‌های تک‌گیاه، ارده، عرق گیاهی و روغن‌های سنتی؛ با ارسال به سراسر ایران.',B('#/c/honey')+'مشاهده عسل‌ها</a>'+B('#/cats',1)+'دسته‌بندی‌ها</a>'],
-['<div class="em">🐝</div>','چرا عسل باقران؟','h2','مستقیم از زنبوردار به شما','<span>مستقیم از زنبوردار</span><span>بسته‌بندی بهداشتی</span><span>ارسال به سراسر ایران</span><span>فروشگاه حضوری</span><span>۲۰٪ تخفیف ویژه</span>',B('#/cats')+'همه محصولات</a>'],
-[ph('honey')?img(ph('honey')):'<div class="em">🍯</div>','عسل‌های ویژه','h2','عسل‌های تک‌گیاه و مخلوط','عناب، کنار، آویشن، گون، زعفران و ده‌ها نوع دیگر عسل طبیعی.',B('#/c/honey')+'مشاهده عسل‌ها</a>'],
-[ph('ardeh')?img(ph('ardeh')):'<div class="em">🥜</div>','ارده و شیره‌ها','h2','ارده، شیره و کره بادام‌زمینی','ارده کنجد، شکلاتی، شیره انگور و خرما و رب انار با طعم سنتی.',B('#/c/ardeh')+'مشاهده ارده و شیره</a>'],
-['<div class="em">🏪</div>','فروشگاه حضوری','h2','به فروشگاه ما در بیرجند بیایید',SHOP.addr+' — تلفن: '+pd(SHOP.phone),`<a class="btn" target="_blank" rel="noopener" href="${SHOP.map}">عسل باقران بیرجند | مسیریابی با نشان</a><a class="btn gh2" href="#/contact">تماس با ما</a>`]]};
+const SL=()=>{const ph=c=>(P.find(p=>p.c==c&&PHOTOS.includes(p.id))||{id:'h1'}).id,B=(h,t)=>`<a class="btn${t?' gh2':''}" href="${h}">`;return [
+['h2','عسل طبیعی بیرجند','h1','از کندوی کوهستان تا سفره شما','عسل‌های تک‌گیاه، ارده، عرق گیاهی و روغن‌های سنتی؛ با ارسال به سراسر ایران.',B('#/c/honey')+'مشاهده عسل‌ها</a>'+B('#/cats',1)+'دسته‌بندی‌ها</a>'],
+['h9','چرا عسل باقران؟','h2','مستقیم از زنبوردار به شما','<span>مستقیم از زنبوردار</span><span>قیمت مناسب</span><span>کیفیت بالا</span><span>بسته‌بندی بهداشتی</span><span>ارسال به سراسر ایران</span><span>فروشگاه حضوری</span><span>۲۰٪ تخفیف ویژه</span>',B('#/cats')+'همه محصولات</a>'],
+[ph('honey'),'عسل‌های ویژه','h2','عسل‌های تک‌گیاه و مخلوط','عناب، کنار، آویشن، گون، زعفران و ده‌ها نوع دیگر عسل طبیعی.',B('#/c/honey')+'مشاهده عسل‌ها</a>'],
+[ph('ardeh'),'ارده و شیره‌ها','h2','ارده، شیره و کره بادام‌زمینی','ارده کنجد، شکلاتی، شیره انگور و خرما و رب انار با طعم سنتی.',B('#/c/ardeh')+'مشاهده ارده و شیره</a>'],
+[ph('arq'),'فروشگاه حضوری','h2','به فروشگاه ما در بیرجند بیایید',SHOP.addr+' — تلفن: '+pd(SHOP.phone),`<a class="btn" target="_blank" rel="noopener" href="${SHOP.map}">مسیریابی با نشان</a><a class="btn gh2" href="#/contact">تماس با ما</a>`]]};
 let HI=0,HT;
-const homeV=()=>{const L=SL();return `<section class="hero"><div class="hi3"><div class="hs" id="hs" tabindex="0" aria-roledescription="carousel" aria-label="ویترین عسل باقران">${L.map((x,n)=>`<article class="hs-s s${n}" data-n="${n}"><div class="hs-m">${x[0]}</div><div class="hs-t"><div class="k">${x[1]}</div><${x[2]}>${x[3]}</${x[2]}>${x[4].startsWith('<span')?`<div class="ch">${x[4]}</div>`:`<p>${x[4]}</p>`}<div>${x[5]}</div></div></article>`).join('')}</div><div class="hs-ctl"><button class="ar" onclick="hsl(1)" aria-label="بعدی">›</button><div class="hs-d">${L.map((_,n)=>`<i onclick="hsl(0,${n})"></i>`).join('')}</div><button class="ar" onclick="hsl(-1)" aria-label="قبلی">‹</button></div></div></section>
+const homeV=()=>{const L=SL();return `<section class="hero"><div class="hi3"><div class="hs" id="hs" tabindex="0" aria-roledescription="carousel" aria-label="ویترین عسل باقران">${L.map((x,n)=>`<article class="hs-s s${n}" data-n="${n}"><img class="sb" src="images/${x[0]}.jpg" alt="" draggable="false" ${n?'loading="lazy"':'fetchpriority="high"'} onerror="this.remove()"><div class="hs-t"><div class="k">${x[1]}</div><${x[2]}>${x[3]}</${x[2]}>${x[4].startsWith('<span')?`<div class="ch">${x[4]}</div>`:`<p>${x[4]}</p>`}<div>${x[5]}</div></div></article>`).join('')}</div><div class="hs-ctl"><button class="ar" onclick="hsl(1)" aria-label="بعدی">›</button><div class="hs-d">${L.map((_,n)=>`<i onclick="hsl(0,${n})"></i>`).join('')}</div><button class="ar" onclick="hsl(-1)" aria-label="قبلی">‹</button></div></div></section>
 
 <div class="wrap">${saleV()}${Object.keys(CATS).map(row).join('')}
 <div class="fe"><div><span>🐝</span>مستقیم از زنبوردار</div><div><span>📦</span>ارسال به سراسر ایران</div><div><span>🏪</span>فروشگاه حضوری در بیرجند</div><div><span>🍯</span>بسته‌بندی بهداشتی</div></div></div>`};
@@ -589,31 +632,6 @@ function place(){const g=i=>$(i).value.trim(),n=g('#nm'),t=en(g('#tl')).replace(
 function invoice(o){CUR=o.txt;const q=encodeURIComponent(o.txt),S=SHOP;
  const L=[[S.tg,'https://t.me/'+S.tg+'?text='+q,'تلگرام'],[S.wa,'https://wa.me/'+S.wa+'?text='+q,'واتساپ'],[S.eitaa,'https://eitaa.com/'+S.eitaa,'ایتا'],[S.bale,'https://ble.ir/'+S.bale,'بله'],[S.phone,'sms:'+S.phone+'?body='+q,'پیامک']].filter(x=>x[0]).map(x=>`<a class="add" href="${x[1]}" target="_blank" rel="noopener">ارسال در ${x[2]}</a>`).join('');
  sheet(`<h2 class="t">فاکتور صادر شد</h2><p>کد پیگیری: <b>${pd(o.code)}</b><br>مبلغ قابل پرداخت: <b>${fa(o.sum)} تومان</b></p><b>۱. ارسال سفارش به فروشگاه</b>${L||'<p class="note">راه‌های ارتباطی هنوز تنظیم نشده؛ متن سفارش را کپی کنید.</p>'}<button class="add" onclick="cp(CUR)">کپی متن سفارش</button><b>۲. واریز کارت‌به‌کارت</b>${cardH()}<b>۳. ارسال رسید</b><p class="note">تصویر رسید را همراه کد پیگیری برای فروشگاه بفرستید.</p>`)}
-$('#lg').innerHTML=BEE;drawLogo();
-async function drawLogo(){
- const T='عسل باقران بیرجند',px=90,F='600 '+px+'px "Noto Nastaliq Urdu"';
- try{await document.fonts.load(F,T);if(!document.fonts.check(F,T))return}catch(e){return}
- const c=$('#lgc');if(!c)return;
- const m=document.createElement('canvas').getContext('2d');m.font=F;m.direction='rtl';
- const t=m.measureText(T),pd2=Math.round(px*.2),w=Math.ceil(t.width)+2*pd2,A=Math.ceil(t.actualBoundingBoxAscent)+Math.round(pd2/2),D=Math.ceil(t.actualBoundingBoxDescent)+Math.round(pd2/2),h=A+D;
- const o=document.createElement('canvas');o.width=w;o.height=h;const x=o.getContext('2d',{willReadFrequently:true});
- x.font=F;x.direction='rtl';x.textAlign='right';x.textBaseline='alphabetic';x.fillStyle='#000';x.fillText(T,w-pd2,A);
- const im=x.getImageData(0,0,w,h),a=im.data,lab=new Uint8Array(w*h),dots=[];
- for(let i=0;i<w*h;i++){if(lab[i]||a[i*4+3]<10)continue;
-  const st=[i],pl=[];lab[i]=1;let x0=w,x1=0,y0=h,y1=0,sx=0,sy=0;
-  while(st.length){const j=st.pop();pl.push(j);const cx=j%w,cy=(j/w)|0;
-   if(cx<x0)x0=cx;if(cx>x1)x1=cx;if(cy<y0)y0=cy;if(cy>y1)y1=cy;sx+=cx;sy+=cy;
-   for(const n of [cx>0?j-1:-1,cx<w-1?j+1:-1,cy>0?j-w:-1,cy<h-1?j+w:-1])if(n>=0&&!lab[n]&&a[n*4+3]>=10){lab[n]=1;st.push(n)}}
-  const bw=x1-x0+1,bh=y1-y0+1,M=Math.max(bw,bh);
-  if(M<px*.26&&M>px*.05&&Math.min(bw,bh)/M>.45)dots.push({p:pl,cx:sx/pl.length,cy:sy/pl.length,M})}
- const ok=dots.length>=3;
- if(ok){for(const d of dots)for(const j of d.p)a[j*4+3]=0;x.putImageData(im,0,0)}
- c.width=w;c.height=h;const g=c.getContext('2d');g.drawImage(o,0,0);
- g.globalCompositeOperation='source-in';g.fillStyle='#F6B72B';g.fillRect(0,0,w,h);g.globalCompositeOperation='source-over';
- if(ok)for(const d of dots){const r=d.M*.7;g.beginPath();for(let k=0;k<6;k++){const an=Math.PI/180*(60*k-90);g.lineTo(d.cx+r*Math.cos(an),d.cy+r*Math.sin(an))}g.closePath();
-  const gr=g.createLinearGradient(d.cx,d.cy-r,d.cx,d.cy+r);gr.addColorStop(0,'#FFE9A0');gr.addColorStop(1,'#E9A21B');g.fillStyle=gr;g.fill()}
- const fit=()=>{const s=Math.min(46/h,Math.max(110,innerWidth-250)/w);c.style.width=w*s+'px';c.style.height=h*s+'px'};
- fit();addEventListener('resize',fit);c.hidden=false;c.parentNode.classList.add('cv')}
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let PROF={};try{PROF=JSON.parse(localStorage.getItem('prof')||'{}')||{}}catch(e){}
 const contactHref=()=>{const S=SHOP;return S.phone?'tel:'+S.phone:S.wa?'https://wa.me/'+S.wa:S.tg?'https://t.me/'+S.tg:S.eitaa?'https://eitaa.com/'+S.eitaa:S.bale?'https://ble.ir/'+S.bale:''};
@@ -621,21 +639,22 @@ const PH=sv('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2
 function profile(){const h=contactHref();
  sheet(`<h2 class="t">پروفایل من</h2><p class="note">اطلاعات شما فقط روی همین دستگاه ذخیره می‌شود و فاکتور بعدی با آن پر می‌شود.</p><input id="pn" placeholder="نام و نام خانوادگی" autocomplete="name" value="${esc(PROF.n)}"><input id="pt" type="tel" placeholder="شماره تماس" autocomplete="tel" value="${esc(PROF.t)}"><input id="pa" placeholder="آدرس کامل و کدپستی" autocomplete="street-address" value="${esc(PROF.a)}"><button class="add" onclick="saveProf()">ذخیره اطلاعات</button><a class="add x" href="#/fav" onclick="sheet()">علاقه‌مندی‌ها${FAV.length?' ('+fa(FAV.length)+')':''}</a>${h?`<a class="add call" href="${h}" target="_blank" rel="noopener">${PH}تماس با فروشگاه</a>`:`<button class="add call" onclick="toast('راه ارتباطی فروشگاه هنوز تنظیم نشده است')">${PH}تماس با فروشگاه</button>`}`)}
 function saveProf(){PROF={...PROF,n:$('#pn').value.trim(),t:$('#pt').value.trim(),a:$('#pa').value.trim()};try{localStorage.setItem('prof',JSON.stringify(PROF))}catch(e){}sheet();toast('اطلاعات ذخیره شد')}
-function mark(){const h=(decodeURIComponent(location.hash.slice(1))||'/').split('/')[1]||'';const t=h==''?'home':(h=='cats'||h=='c')?'cats':h=='cart'?'cart':h=='orders'?'orders':'';document.querySelectorAll('.bn a').forEach(a=>a.classList.toggle('on',a.dataset.t==t))}
+function mark(){const h=(decodeURIComponent(location.hash.slice(1))||'/').split('/')[1]||'';const t=h==''?'home':(h=='cats'||h=='c')?'cats':h=='cart'?'cart':h=='fav'?'fav':h=='orders'?'orders':'';document.querySelectorAll('.bn a').forEach(a=>a.classList.toggle('on',a.dataset.t==t))}
 function toggleSearch(f){const s=$('#sp'),o=f===undefined?!s.classList.contains('open'):f;if(!o)setTimeout(()=>{$('#sg').innerHTML=''},300);s.classList.toggle('open',o);$('#bs').setAttribute('aria-expanded',o);if(o)setTimeout(()=>$('#q').focus(),80)}
 function doSearch(){const v=$('#q').value.trim();if(!v){$('#q').focus();return}location.hash='#/s/'+encodeURIComponent(v);toggleSearch(false);$('#q').blur()}
-function setTheme(t,keep){document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t=='dark'?'#4A2E12':'#3A2210';if(keep){try{localStorage.setItem('theme',t)}catch(e){}}const b=$('#bt');if(b){b.setAttribute('aria-pressed',t=='dark');b.setAttribute('aria-label',t=='dark'?'تغییر به حالت روز':'تغییر به حالت شب')}}
+function setTheme(t,keep){document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t=='dark'?'#241709':'#3A2210';if(keep){try{localStorage.setItem('theme',t)}catch(e){}}const b=$('#bt');if(b){b.setAttribute('aria-pressed',t=='dark');b.setAttribute('aria-label',t=='dark'?'تغییر به حالت روز':'تغییر به حالت شب')}}
 const toggleTheme=()=>setTheme(document.documentElement.dataset.theme=='dark'?'light':'dark',1);
 try{matchMedia('(prefers-color-scheme:dark)').addEventListener('change',e=>{let s;try{s=localStorage.getItem('theme')}catch(x){}if(!s)setTheme('light')})}catch(e){}
 addEventListener('keydown',e=>{if(e.key=='Escape')sheet()});
 setTheme(document.documentElement.dataset.theme||'light');
 const HEART=sv('<path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/>'),TRASH=sv('<path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13"/>');
 let FAV=[];try{FAV=JSON.parse(localStorage.getItem('fav')||'[]')||[]}catch(e){}
+function favB(){const e=$('#c3');if(e)e.textContent=FAV.length?fa(FAV.length):''}favB();
 const nz=s=>String(s).replace(/ي/g,'ی').replace(/ك/g,'ک');
 const qa0=id=>OOS.includes(pid(id))?'<button class="ad off" disabled>ناموجود</button>':cart[id]?`<div class="st"><button onclick="step('${id}',1,event)" aria-label="زیاد">+</button><b>${fa(cart[id])}</b><button onclick="step('${id}',-1,event)" aria-label="کم">${cart[id]>1?'−':TRASH}</button></div>`:`<button class="ad" onclick="add('${id}',1,event)">افزودن به سبد</button>`;
 function refQ(id){document.querySelectorAll(`[data-q="${id}"]`).forEach(e=>e.innerHTML=qa(id))}
 function step(id,d,e){e.preventDefault();e.stopPropagation();cart[id]=(cart[id]||0)+d;if(cart[id]<1)delete cart[id];save();refQ(pid(id))}
-function fav(id,e){e.preventDefault();e.stopPropagation();const i=FAV.indexOf(id);if(i<0)FAV.push(id);else FAV.splice(i,1);try{localStorage.setItem('fav',JSON.stringify(FAV))}catch(x){}
+function fav(id,e){e.preventDefault();e.stopPropagation();const i=FAV.indexOf(id);if(i<0)FAV.push(id);else FAV.splice(i,1);try{localStorage.setItem('fav',JSON.stringify(FAV))}catch(x){}favB();
  document.querySelectorAll(`[data-f="${id}"]`).forEach(b=>b.classList.toggle('on',i<0));
  if(i<0&&e.currentTarget&&e.currentTarget.animate)e.currentTarget.animate([{transform:'scale(1)'},{transform:'scale(1.35)'},{transform:'scale(1)'}],{duration:350,easing:'ease-out'});
  toast(i<0?'به علاقه‌مندی‌ها اضافه شد':'از علاقه‌مندی‌ها حذف شد');if(location.hash.startsWith('#/fav'))route(1)}
@@ -651,7 +670,7 @@ function rsub(pid){const n=$('#rn').value.trim(),t=$('#rt').value.trim();if(!n||
 const adminV=()=>{if(sessionStorage.getItem('adm')!='1'){if(prompt('رمز مدیر را وارد کنید')!==ADMIN_PIN)return '<div class="wrap"><p>دسترسی غیرمجاز</p></div>';sessionStorage.setItem('adm','1')}const L=RV('rv_pend');return `<div class="wrap"><h2 class="t">مدیریت نظرات</h2>${L.length?L.map(r=>`<div class="rv it"><b>${esc(r.n)}</b> <span class="stars">${'★'.repeat(r.s)}</span> — ${esc((P.find(x=>x.id==r.p)||{}).n||'')}<br>${esc(r.t)}<br><button class="add" style="width:auto;padding:6px 18px" onclick="rmod(${r.id},1)">تایید</button> <button class="add gh" style="width:auto;padding:6px 18px" onclick="rmod(${r.id},0)">حذف</button></div>`).join(''):'<p>نظر در انتظار تاییدی وجود ندارد.</p>'}</div>`};
 function rmod(id,ok){let L=RV('rv_pend');const r=L.find(x=>x.id==id);L=L.filter(x=>x.id!=id);RW('rv_pend',L);if(ok&&r){const A=RV('rv_ok');A.push(r);RW('rv_ok',A)}route(1)}
 function hsl(d,to){const n=document.querySelectorAll('.hs-s').length;HI=to!==undefined?to:(HI+d+n)%n;hsr()}
-function hsr(){const S=document.querySelectorAll('.hs-s'),n=S.length;S.forEach((e,i)=>{let o=((i-HI)%n+n)%n;if(o>n/2)o-=n;const a=Math.abs(o),sm=innerWidth<700?.5:.6;e.style.transform=`translateX(${-o*sm*100}%) translateZ(${-a*220}px) rotateY(${o*28}deg) scale(${1-a*.08})`;e.style.opacity=a>1?0:1-a*.45;e.style.visibility=a>1?'hidden':'visible';e.style.zIndex=9-a;e.style.pointerEvents=o?'none':'auto';e.setAttribute('aria-hidden',o?'true':'false')});document.querySelectorAll('.hs-d i').forEach((e,i)=>e.classList.toggle('on',i==HI))}
+function hsr(){const S=document.querySelectorAll('.hs-s'),n=S.length;S.forEach((e,i)=>{let o=((i-HI)%n+n)%n;if(o>n/2)o-=n;const a=Math.abs(o),sm=.64;e.style.transform=`translateX(${-o*sm*100}%) translateZ(${-a*50}px) rotateY(${o*22}deg)`;e.style.opacity=a>1?0:1-a*.5;e.style.visibility=a>1?'hidden':'visible';e.style.zIndex=9-a;e.style.pointerEvents=o?'none':'auto';e.setAttribute('aria-hidden',o?'true':'false')});document.querySelectorAll('.hs-d i').forEach((e,i)=>e.classList.toggle('on',i==HI))}
 (()=>{let x0=null;document.addEventListener('pointerdown',e=>{if(e.target.closest('#hs'))x0=e.clientX});document.addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>45)hsl(d>0?1:-1)});document.addEventListener('keydown',e=>{if(e.target.id=='hs'){if(e.key=='ArrowLeft')hsl(1);if(e.key=='ArrowRight')hsl(-1)}});
  document.body.insertAdjacentHTML('afterbegin','<div id="pg"></div>');addEventListener('scroll',()=>{const h=document.documentElement;$('#pg').style.width=(scrollY/Math.max(1,h.scrollHeight-innerHeight)*100)+'%'},{passive:true})})();
 const DISC=.2,JEL=['h27'];
