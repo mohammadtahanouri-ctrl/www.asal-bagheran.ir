@@ -305,9 +305,9 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--g2);outline-offset:
 .hero{position:relative}
 .hi3{max-width:1280px;margin:auto;padding:12px 0 4px;overflow-x:clip}
 .hs{position:relative;height:360px;perspective:1100px;outline:none;touch-action:pan-y}
-.hs-s{position:absolute;top:4px;left:50%;width:min(92vw,760px);height:344px;margin-left:calc(min(92vw,760px)/-2);border-radius:26px;overflow:hidden;background:#241309;color:#FFF3D6;border:1px solid rgba(255,210,90,.5);box-shadow:0 10px 22px rgba(0,0,0,.28);transition:transform .8s cubic-bezier(.22,.8,.24,1),opacity .6s;will-change:transform,opacity}
+.hs-s{position:absolute;top:4px;left:50%;width:min(92vw,760px);height:344px;margin-left:calc(min(92vw,760px)/-2);border-radius:26px;overflow:hidden;background:#241309;color:#FFF3D6;border:1px solid rgba(255,210,90,.5);box-shadow:0 10px 22px rgba(0,0,0,.28);transition:transform .5s cubic-bezier(.22,.8,.24,1),opacity .4s;will-change:transform,opacity;backface-visibility:hidden;contain:layout paint}
 .hs-s .sb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hs-s .gl{position:absolute;inset:0;background:rgba(36,20,8,.4);-webkit-backdrop-filter:blur(2px)!important;backdrop-filter:blur(2px)!important}
+.hs-s .gl{position:absolute;inset:0;background:rgba(36,20,8,.4);}
 .hs-s .in{text-shadow:0 1px 3px rgba(0,0,0,.75);position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;gap:8px;padding:12px;overflow:hidden;min-width:0}
 .hs-hd{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;flex:none}
 .hs-hd .tt{min-width:0;flex:0 1 auto;text-align:center}
@@ -370,6 +370,31 @@ body:not(.hm) .aura i{animation:none}
 @keyframes pnb{50%{transform:translateY(-5px)}}
 @keyframes drv{from{left:0}to{left:calc(100% - 56px)}}
 @media(prefers-reduced-motion:reduce){.bz,.bz .wg,.rd .pn,.rd .car{animation:none}}
+
+/* اسلایدر سبک */
+.hs.nt .hs-s{transition:none}
+/* فوتر */
+.fis{display:inline-flex;gap:8px;vertical-align:middle;margin-inline-start:10px}
+.fi{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(255,210,90,.22)}
+.fi svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.en{margin-top:16px}
+.enb{position:relative;display:inline-block;overflow:hidden;border-radius:16px;background:#fff;min-width:110px;min-height:110px}
+.enb img{display:block;border-radius:16px}
+.soon{position:absolute;left:-12%;right:-12%;top:50%;transform:translateY(-50%) rotate(-12deg);background:rgba(220,38,38,.93);color:#fff;font-size:15px;line-height:1.8;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+/* توضیحات محصول */
+.dcard{background:var(--glass);border:1px solid var(--glass-b);border-radius:20px;padding:14px 16px;box-shadow:var(--glass-sh);margin:10px 0}
+.dcard h2{margin:6px 0}
+.dtx:not(.open){max-height:5.6em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.mbtn{display:block;margin:8px auto 0;border:0;border-radius:99px;padding:6px 22px;font:inherit;font-weight:700;background:var(--soft);color:var(--g2);cursor:pointer}
+.sbar{display:none}
+@media(max-width:900px){.sbar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:fixed;z-index:29;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom));padding:8px 14px;background:var(--glass);border-top:1px solid var(--glass-b);box-shadow:0 -4px 14px rgba(0,0,0,.15)}.sbar .sp{font-weight:800;font-size:17px}.sbar .add{width:auto;flex:1;max-width:240px;margin:0}#app:has(.sbar){padding-bottom:84px}}
+/* فیلتر */
+.tl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fb2{position:relative;display:inline-flex;align-items:center;gap:6px;border:0;border-radius:99px;padding:7px 16px;font:inherit;font-weight:700;color:#fff;background:linear-gradient(135deg,#F0A91E,#B05A08);box-shadow:0 4px 12px rgba(176,90,8,.35);cursor:pointer}
+.fb2 svg{width:18px;height:18px}
+.fb2.on:after{content:"";position:absolute;top:2px;right:4px;width:10px;height:10px;border-radius:50%;background:#22C55E;border:2px solid #fff}
+.frow{display:flex;align-items:center;justify-content:space-between}
+.frow input{width:22px;height:22px;accent-color:var(--g2)}
 </style>
 </head>
 <body>
@@ -389,7 +414,8 @@ body:not(.hm) .aura i{animation:none}
 <nav class="mn" id="nv"></nav>
 </header>
 <main id="app"></main>
-<footer><b>عسل باقران</b><br>بیرجند، نبش چهارراه استادیوم، نبش مفتح ۳۶<br><a href="tel:09153620784" dir="ltr">۰۹۱۵۳۶۲۰۷۸۴</a><i class="hxb"></i><a href="#/contact">تماس با ما</a><br><small>قیمت‌ها به تومان و با ۲۰٪ تخفیف اعمال‌شده است.</small></footer>
+<footer><b>عسل باقران</b><br>بیرجند، نبش چهارراه استادیوم، نبش مفتح ۳۶<br><a href="tel:09153620784" dir="ltr">۰۹۱۵۳۶۲۰۷۸۴</a><i class="hxb"></i><a href="#/contact">تماس با ما</a><span class="fis"><a class="fi" href="tel:09153620784" aria-label="تماس تلفنی"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a><a class="fi" href="sms:09153620784" aria-label="ارسال پیامک"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></a></span>
+<div class="en"><div class="enb"><img src="images/enamad.jpg" width="110" height="110" alt="نماد اعتماد الکترونیکی" loading="lazy" onerror="this.style.display='none'"><b class="soon">به زودی</b></div></div></footer>
 <nav class="bn" aria-label="ناوبری اصلی"><a href="#/" data-t="home"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg></span>خانه</a><a href="#/cats" data-t="cats"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span>دسته‌بندی</a><a href="#/cart" data-t="cart"><span class="ico" id="bi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><i id="c2"></i></span>سبد خرید</a><a href="#/fav" data-t="fav"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><i id="c3"></i></span>علاقه‌مندی‌ها</a><a href="#/orders" data-t="orders"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>پیگیری سفارشات</a></nav><div id="ts"></div>
 <script>
 const CATS={
@@ -491,21 +517,24 @@ const homeV=()=>{const L=SL();return `<section class="hero"><div class="hi3"><di
 <div class="wrap">${saleV()}${Object.keys(CATS).map(row).join('')}
 <div class="fe"><div><span>🐝</span>مستقیم از زنبوردار</div><div><span>📦</span>ارسال به سراسر ایران</div><div><span>🏪</span>فروشگاه حضوری در بیرجند</div><div><span>🍯</span>بسته‌بندی بهداشتی</div></div></div>`};
 
-const pk=p=>pr(p,WS(p)[0]),srt=a=>SORT=='a'?[...a].sort((x,y)=>pk(x)-pk(y)):SORT=='d'?[...a].sort((x,y)=>pk(y)-pk(x)):a;
+const pk=p=>pr(p,WS(p)[0]),oo=a=>[...a.filter(p=>!OOS.includes(p.id)),...a.filter(p=>OOS.includes(p.id))],srt=a=>oo(SORT=='a'?[...a].sort((x,y)=>pk(x)-pk(y)):SORT=='d'?[...a].sort((x,y)=>pk(y)-pk(x)):a);
 const chips=c=>`<div class="chp">${Object.keys(CATS).map(k=>`<a class="${k==c?'on':''}" href="#/c/${k}">${CATS[k].e} ${CATS[k].n}</a>`).join('')}</div>`;
-const listV=(t,a,cur)=>`<div class="wrap"><div class="bc"><a href="#/">خانه</a> › ${t}</div>${cur?chips(cur):''}<div class="bar"><h2 class="t">${t}</h2><select aria-label="مرتب‌سازی" onchange="SORT=this.value;route(1)"><option value="">مرتب‌سازی: پیش‌فرض</option><option value="a"${SORT=='a'?' selected':''}>ارزان‌ترین</option><option value="d"${SORT=='d'?' selected':''}>گران‌ترین</option></select></div>${a.length?`<div class="grid">${srt(a).map(card).join('')}</div>`:'<p>محصولی پیدا نشد. عبارت دیگری را جستجو کنید.</p>'}</div>`;
-
+const FLT={av:0,mn:0,mx:0},fAct=()=>FLT.av||FLT.mn||FLT.mx,flt=a=>a.filter(p=>{const x=pk(p);return(!FLT.av||!OOS.includes(p.id))&&(!FLT.mn||x>=FLT.mn)&&(!FLT.mx||x<=FLT.mx)});
+const FI='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 5h17l-6.5 7.8V19l-4 2v-8.2z"/></svg>';
+function fopen(){sheet(`<h2 class="t">فیلتر محصولات</h2><label class="fd frow"><span>فقط محصولات موجود</span><input id="fa" type="checkbox" ${FLT.av?'checked':''}></label>${fd('fmn','حداقل قیمت (تومان)',0,`<input id="fmn" inputmode="numeric" placeholder="مثلاً 200000" value="${FLT.mn||''}">`)}${fd('fmx','حداکثر قیمت (تومان)',0,`<input id="fmx" inputmode="numeric" placeholder="مثلاً 1000000" value="${FLT.mx||''}">`)}<button class="add" onclick="fap()">اعمال فیلتر</button><button class="add gh" onclick="fcl()">حذف فیلترها</button>`)}
+function fap(){const n=i=>+en($(i).value.replace(/[,،\s]/g,''))||0;FLT.av=$('#fa').checked?1:0;FLT.mn=n('#fmn');FLT.mx=n('#fmx');sheet();route(1)}
+function fcl(){FLT.av=FLT.mn=FLT.mx=0;sheet();route(1)}
+const listV=(t,a,cur)=>{const f=flt(a);return `<div class="wrap"><div class="bc"><a href="#/">خانه</a> › ${t}</div>${cur?chips(cur):''}<div class="bar"><h2 class="t">${t}</h2><div class="tl"><select aria-label="مرتب‌سازی" onchange="SORT=this.value;route(1)"><option value="">مرتب‌سازی: پیش‌فرض</option><option value="a"${SORT=='a'?' selected':''}>ارزان‌ترین</option><option value="d"${SORT=='d'?' selected':''}>گران‌ترین</option></select><button class="fb2${fAct()?' on':''}" onclick="fopen()" aria-label="فیلتر محصولات">${FI}<span>فیلتر</span></button></div></div>${f.length?`<div class="grid">${srt(f).map(card).join('')}</div>`:`<p>محصولی پیدا نشد${fAct()?' (فیلتر فعال است)':''}.</p>`}</div>`};
 function prodV(id){const p=P.find(x=>x.id==id);if(!p)return homeV();const C=CATS[p.c];
 return `<div class="wrap"><div class="bc"><a href="#/">خانه</a> › <a href="#/c/${p.c}">${C.n}</a> › ${p.n}</div>
 <div class="pg"><div class="pim"><div class="im">${img(p)}</div><button class="hb${FAV.includes(p.id)?' on':''}" data-f="${p.id}" onclick="fav('${p.id}',event)" aria-label="علاقه‌مندی">${HEART}</button></div>
 <div><h1>${p.n}</h1><div class="chips">${props(p).slice(0,4).map(x=>`<span>${x}</span>`).join('')}</div>
-<h2>توضیحات</h2>${DESC(p)}
-<h2>خواص و ویژگی‌ها</h2><ul style="padding-right:20px">${props(p).map(x=>`<li>${x}</li>`).join('')}</ul>
-<h2>طرز مصرف و نگهداری</h2><p>${USE[p.c]}</p><p class="note">اطلاعات خواص بر پایه باورهای سنتی است و جایگزین مشاوره پزشک نیست.</p></div>
+<div class="dcard"><h2>توضیحات</h2><div id="dtx" class="dtx">${DESC(p)}</div><div id="dmx" hidden><h2>خواص و ویژگی‌ها</h2><ul style="padding-right:20px">${props(p).map(x=>`<li>${x}</li>`).join('')}</ul><h2>طرز مصرف و نگهداری</h2><p>${USE[p.c]}</p><p class="note">اطلاعات خواص بر پایه باورهای سنتی است و جایگزین مشاوره پزشک نیست.</p></div><button class="mbtn" onclick="tgm(this)">بیشتر ▾</button></div></div>
 <aside class="buy">${skH(p,1)}${wsH(p)}
 <div class="qty"><span>تعداد</span><div class="st"><button type="button" onclick="qn(1)" aria-label="زیاد">+</button><input id="n" type="number" inputmode="numeric" min="1" max="99" value="1" aria-label="تعداد"><button type="button" onclick="qn(-1)" aria-label="کم">−</button></div></div>
 ${OOS.includes(p.id)?'<button class="add off" disabled>ناموجود</button>':`<button class="add" onclick="add(wk('${p.id}'),$('#n').value,event)">افزودن به سبد خرید</button>`}<button class="add gh" onclick="shr()">اشتراک‌گذاری محصول</button>
 <p class="note">🏪 فروشگاه حضوری در بیرجند<br>📦 ارسال به سراسر ایران</p></aside></div>
+<div class="sbar"><div class="sp" id="sbp">${fa(pr(p,WS(p)[0]))} <small>تومان</small></div>${OOS.includes(p.id)?'<button class="add off" disabled>ناموجود</button>':`<button class="add" onclick="add(wk('${p.id}'),$('#n').value,event)">افزودن به سبد</button>`}</div>
 ${rvV(p.id)}<div class="sh"><h2>محصولات مشابه</h2></div><div class="grid">${P.filter(x=>x.c==p.c&&x.id!=id).slice(0,4).map(card).join('')}</div></div>`}
 
 function cartV(){const L=Object.entries(cart);let sum=0;
@@ -517,7 +546,7 @@ function route(keep){clearInterval(HT);const [,k,a]=hh().split('/');let v;
  else if(k=='p')v=prodV(a);else if(k=='fav')v=favV();else if(k=='admin')v=adminV();else if(k=='contact')v=contactV();else if(k=='cart')v=cartV();else if(k=='orders')v=ordV();else if(k=='cats')v=catsV();
  else if(k=='s')v=listV('نتایج جستجو: «'+esc(a||'')+'»',P.filter(p=>p.n.includes(nz(a||''))));
  else v=homeV();
- const ap=$('#app');ap.innerHTML=v;mark();document.body.classList.toggle('hm',!!$('#hs'));if($('#hs')){hsr();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)HT=setInterval(()=>{if(!document.hidden&&!HP)hsl(1)},6000)}if(keep!==1){ap.classList.remove('in');void ap.offsetWidth;ap.classList.add('in');scrollTo(0,0)}const ch=document.querySelector('.chp .on');if(ch&&keep!==1)ch.scrollIntoView({inline:'center',block:'nearest'})}
+ const ap=$('#app');ap.innerHTML=v;mark();document.body.classList.toggle('hm',!!$('#hs'));if($('#hs')){$('#hs').classList.add('nt');hsr();requestAnimationFrame(()=>requestAnimationFrame(()=>{const h=$('#hs');h&&h.classList.remove('nt')}));if(!matchMedia('(prefers-reduced-motion:reduce)').matches)HT=setInterval(()=>{if(!document.hidden&&!HP)hsl(1)},6000)}if(keep!==1){ap.classList.remove('in');void ap.offsetWidth;ap.classList.add('in');scrollTo(0,0)}const ch=document.querySelector('.chp .on');if(ch&&keep!==1)ch.scrollIntoView({inline:'center',block:'nearest'})}
 
 
 const SHOP={addr:'بیرجند، نبش چهارراه استادیوم، نبش مفتح ۳۶',wa:'',tg:'',eitaa:'',bale:'',phone:'09153620784',card:'6063731225407171',cardName:'معصومه غفوری حسن آباد',bank:'بانک قرض‌الحسنه مهر ایران',map:'https://nshn.ir/5aQbo15S_JspH4'}; // اطلاعات تماس و شماره کارت فروشگاه را اینجا وارد کنید
@@ -673,7 +702,7 @@ function rdel(id){RW('rv_ok',RV('rv_ok').filter(x=>x.id!=id));route(1)}
 function rexp(){const t=JSON.stringify(rvAll().map(r=>({id:r.id,p:r.p,n:r.n,s:+r.s,t:r.t,d:r.d})),null,1);$('#rx').value=t;cp(t)}
 function hsl(d,to){const n=document.querySelectorAll('.hs-s').length;HI=to!==undefined?to:(HI+d+n)%n;hsr()}
 function hsr(){const S=document.querySelectorAll('.hs-s'),n=S.length;S.forEach((e,i)=>{let o=((i-HI)%n+n)%n;if(o>n/2)o-=n;const a=Math.abs(o),sm=.64;e.style.transform=`translateX(${-o*sm*100}%) translateZ(${-a*50}px) rotateY(${o*22}deg)`;e.style.opacity=a>1?0:1-a*.5;e.style.visibility=a>1?'hidden':'visible';e.style.zIndex=9-a;e.style.pointerEvents=o?'none':'auto';e.setAttribute('aria-hidden',o?'true':'false')});document.querySelectorAll('.hs-d i').forEach((e,i)=>e.classList.toggle('on',i==HI))}
-(()=>{let x0=null;document.addEventListener('pointerdown',e=>{if(e.target.closest('#hs')){x0=e.clientX;HP=1}});document.addEventListener('pointerup',e=>{HP=0;if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>45)hsl(d<0?1:-1)});document.addEventListener('pointercancel',()=>{HP=0;x0=null});
+(()=>{let x0=null;var y0=0;document.addEventListener('pointerdown',e=>{if(e.target.closest('#hs')){x0=e.clientX;y0=e.clientY;HP=1}});document.addEventListener('pointerup',e=>{HP=0;if(x0===null)return;const dx=e.clientX-x0,dy=e.clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.3)hsl(dx>0?1:-1)});document.addEventListener('pointercancel',()=>{HP=0;x0=null});
 document.addEventListener('keydown',e=>{if(e.target.id=='hs'){if(e.key=='ArrowLeft')hsl(1);if(e.key=='ArrowRight')hsl(-1)}});
  document.body.insertAdjacentHTML('afterbegin','<div id="pg"></div>');addEventListener('scroll',()=>{const h=document.documentElement;$('#pg').style.width=(scrollY/Math.max(1,h.scrollHeight-innerHeight)*100)+'%'},{passive:true})})();
 const DISC=.2,HALF=.5,FIXW={h27:10,h34:30,h35:30}; // HALF = ضریب قیمت ۵۰۰ گرم نسبت به ۱۰۰۰ گرم
@@ -693,7 +722,8 @@ const cwH=p=>{const L=WS(p);return L.length>1?`<div class="wsel mini" data-wb="$
 function cw(id,w,e){e.preventDefault();e.stopPropagation();SW[id]=w;const p=P.find(x=>x.id==id);document.querySelectorAll(`[data-pr="${id}"]`).forEach(x=>x.innerHTML=prH(p));document.querySelectorAll(`[data-wb="${id}"] button`).forEach(b=>b.classList.toggle('on',+b.dataset.w==w));refQ(id)}
 const ppH=(p,w)=>`<div style="color:var(--m)">${wl(p,w)}</div><div><s>${fa(po(p,w))}</s> <i class="bd2">٪${fa(Math.round((SALE[p.id]||DISC)*100))} تخفیف</i></div><div class="p">${fa(pr(p,w))} <small>تومان</small></div>`;
 const wsH=p=>{const L=WS(p);SW[p.id]=L[0];return (L.length>1?`<div class="wsel">${L.map(w=>`<button class="${w==L[0]?'on':''}" onclick="selW('${p.id}',${w},this)">${fa(w)} گرم</button>`).join('')}</div>`:'')+`<div id="pp">${ppH(p,L[0])}</div>`};
-function selW(id,w,b){SW[id]=w;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x==b));$('#pp').innerHTML=ppH(P.find(x=>x.id==id),w)}
+function selW(id,w,b){SW[id]=w;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x==b));$('#pp').innerHTML=ppH(P.find(x=>x.id==id),w);const sb=$('#sbp');if(sb)sb.innerHTML=fa(pr(P.find(x=>x.id==id),w))+' <small>تومان</small>'}
+function tgm(b){const x=$('#dmx'),o=x.hidden;x.hidden=!o;$('#dtx').classList.toggle('open',o);b.textContent=o?'کمتر ▴':'بیشتر ▾'}
 const wk=id=>{const w=SW[id]||WS(P.find(x=>x.id==id))[0];return w==1000?id:id+'~'+w};
 const MS=sv('<path d="M4 5h16v11H9l-5 4z"/>'),MP=sv('<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>');
 const contactV=()=>`<div class="wrap"><div class="bc"><a href="#/">خانه</a> › تماس با ما</div><h1 class="t" style="font-size:22px">تماس با ما</h1><div class="ct"><a class="cc" href="tel:${SHOP.phone}">${PH}<b>تماس تلفنی</b><span dir="ltr">${pd(SHOP.phone)}</span></a><a class="cc" href="sms:${SHOP.phone}">${MS}<b>ارسال پیامک</b><span>پاسخ در سریع‌ترین زمان</span></a><a class="cc" target="_blank" rel="noopener" href="${SHOP.map}">${MP}<b>آدرس فروشگاه</b><span>${SHOP.addr}</span></a></div><div class="fm1"><h2 class="t">ارسال پیام به ما</h2><input id="cn" placeholder="نام شما"><textarea id="cm" rows="4" placeholder="پیام شما"></textarea><button class="add" onclick="csend()">ارسال پیام (پیامک)</button></div></div>`;
@@ -702,7 +732,7 @@ function shr(){if(navigator.share)navigator.share({title:document.title,url:loca
 
 
 $('#nv').innerHTML='<a href="#/">خانه</a><a href="#/cats">دسته‌بندی‌ها</a><a href="#/orders">پیگیری سفارشات</a><a href="#/fav">علاقه‌مندی‌ها</a><a href="#/contact">تماس با ما</a>'+Object.keys(CATS).map(k=>`<a href="#/c/${k}">${CATS[k].n}</a>`).join('');
-addEventListener('hashchange',()=>{SORT='';sheet();route()});for(const k in cart)if(!P.some(x=>x.id==pid(k))||!(cart[k]>0))delete cart[k];save();rvLoad();route();
+addEventListener('hashchange',()=>{SORT='';FLT.av=FLT.mn=FLT.mx=0;sheet();route()});for(const k in cart)if(!P.some(x=>x.id==pid(k))||!(cart[k]>0))delete cart[k];save();rvLoad();route();
 </script>
 </body>
 </html>
