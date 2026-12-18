@@ -248,12 +248,12 @@ html,body{max-width:100%}body{overflow-x:clip}
 /* رنگ روز (پیش‌فرض): کرم عسلی */
 :root,:root[data-theme=light]{--c:#FFFCF6;--ink:#3A2210;--m:#7D6347;--g2:#B05A08;--b:#EFD9A0;
 --glass:#FFFFFF;--glass-b:#F3E3BE;--glass-sh:0 6px 20px rgba(176,90,8,.10);--gl:linear-gradient(145deg,#FFFFFF,#FFF3D2);
---soft:#FFF0CC;--field:#FFFFFF;--solid:#FFFFFF;--hdr:#3A2210;--dock:#3A2210;--sheet:#FFFFFF;--sheet-b:#F3E3BE;
+--soft:#FFF0CC;--field:#FFFFFF;--solid:#FFFFFF;--hdr:rgba(58,34,16,.72);--dock:rgba(58,34,16,.72);--sheet:#FFFFFF;--sheet-b:#F3E3BE;
 --btn:#3A2210;--btn-t:#FFE9A8;--foot:#3A2210;--toast:#3A2210}
 /* رنگ شب: قهوه‌ای عمیق با طلایی */
 :root[data-theme=dark]{--c:#22170F;--ink:#F8ECD2;--m:#CDB58E;--g2:#F2B544;--b:#4A3822;
 --glass:#2F2217;--glass-b:#4A3822;--glass-sh:0 4px 14px rgba(0,0,0,.4);--gl:linear-gradient(145deg,#33261A,#261A10);
---soft:#43301A;--field:#33261A;--solid:#3A2B1C;--hdr:#241709;--dock:#241709;--sheet:#2E2217;--sheet-b:#4A3822;
+--soft:#43301A;--field:#33261A;--solid:#3A2B1C;--hdr:rgba(36,23,9,.72);--dock:rgba(36,23,9,.72);--sheet:#2E2217;--sheet-b:#4A3822;
 --btn:#E9A21B;--btn-t:#2A1608;--foot:#130D07;--toast:#3A2B1C}
 .top{background:var(--soft);padding:5px 8px}
 header{box-shadow:0 2px 8px rgba(0,0,0,.25)}
@@ -305,9 +305,9 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--g2);outline-offset:
 .hero{position:relative}
 .hi3{max-width:1280px;margin:auto;padding:12px 0 4px;overflow-x:clip}
 .hs{position:relative;height:360px;perspective:1100px;outline:none;touch-action:pan-y}
-.hs-s{position:absolute;top:4px;left:50%;width:min(92vw,760px);height:344px;margin-left:calc(min(92vw,760px)/-2);border-radius:26px;overflow:hidden;background:#241309;color:#FFF3D6;border:1px solid rgba(255,210,90,.5);box-shadow:0 10px 22px rgba(0,0,0,.28);transition:transform .5s cubic-bezier(.22,.8,.24,1),opacity .4s;will-change:transform,opacity;backface-visibility:hidden;contain:layout paint}
+.hs-s{position:absolute;top:4px;left:50%;width:min(92vw,760px);height:344px;margin-left:calc(min(92vw,760px)/-2);border-radius:26px;overflow:hidden;background:#241309;color:#FFF3D6;border:1px solid rgba(255,210,90,.85);box-shadow:0 10px 24px rgba(0,0,0,.4),0 0 0 2px rgba(246,183,43,.25);transition:transform .5s cubic-bezier(.22,.8,.24,1),opacity .4s;will-change:transform,opacity;backface-visibility:hidden;contain:layout paint}
 .hs-s .sb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hs-s .gl{position:absolute;inset:0;background:rgba(36,20,8,.4);}
+.hs-s .gl{position:absolute;inset:0;background:radial-gradient(ellipse 85% 55% at 50% 0%,rgba(246,183,43,.22),transparent 70%),linear-gradient(180deg,rgba(40,21,6,.82),rgba(46,23,6,.78) 50%,rgba(26,12,3,.9))}
 .hs-s .in{text-shadow:0 1px 3px rgba(0,0,0,.75);position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;gap:8px;padding:12px;overflow:hidden;min-width:0}
 .hs-hd{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;flex:none}
 .hs-hd .tt{min-width:0;flex:0 1 auto;text-align:center}
@@ -318,7 +318,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--g2);outline-offset:
 .hxs svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .hxs.big{width:58px;height:66px;font-size:22px;font-weight:800}
 .hs-g{flex:1;min-height:0;display:grid;gap:8px;grid-template-columns:repeat(var(--c,2),minmax(0,1fr));align-content:center;overflow:hidden}
-.gc{display:flex;align-items:center;gap:8px;min-width:0;overflow:hidden;padding:6px 8px;border-radius:14px;border:1px solid rgba(246,183,43,.65);background:rgba(30,16,6,.55);font-size:12px;line-height:1.5;text-align:right}
+.gc{--a:#F6B72B;--ar:246,183,43;position:relative;display:flex;align-items:center;gap:8px;min-width:0;overflow:hidden;padding:6px 8px;border-radius:16px;border:1px solid rgba(var(--ar),.85);background:linear-gradient(135deg,rgba(var(--ar),.34),rgba(44,22,6,.9) 58%,rgba(26,12,3,.94));box-shadow:0 0 0 1px rgba(var(--ar),.2),0 4px 10px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.28),inset 0 0 16px rgba(var(--ar),.16);color:#FFF3D6;font-size:12px;line-height:1.5;text-align:right}
 .gc .tx{min-width:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
 .gc .hxs{width:28px;height:32px}.gc .hxs svg{width:14px;height:14px}.gc .hxs.big{width:58px;height:66px}
 .gc.w{grid-column:1/-1}
@@ -326,7 +326,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--g2);outline-offset:
 .gc.v .tx{-webkit-line-clamp:3}
 .gc.c2{justify-content:center;text-align:center}
 .gc.chs{flex-wrap:wrap;justify-content:center;gap:4px}
-.gc.chs span{padding:0 10px;border-radius:99px;background:rgba(255,210,90,.2);border:1px solid rgba(255,210,90,.45);font-size:12px}
+.gc.chs span{padding:0 10px;border-radius:99px;background:linear-gradient(180deg,rgba(var(--ar),.5),rgba(var(--ar),.16));border:1px solid rgba(var(--ar),.9);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);font-size:12px;font-weight:700;color:#FFF8E4}
 .hs-a{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;flex:none}
 .hs-a .btn{padding:5px 14px;font-size:13px;line-height:1.5;background:#F6B72B;color:#2A1608}
 .hs-a .btn.gh2{background:rgba(255,255,255,.12);color:#FFF3D6;border:2px solid #FFD25A;padding:3px 12px}
@@ -337,6 +337,30 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--g2);outline-offset:
 .hs-d i{width:11px;height:12px;background:rgba(176,90,8,.35);cursor:pointer;transition:.3s;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
 .hs-d i.on{width:14px;height:16px;background:var(--g2)}
 [data-theme=dark] .hs-d i{background:rgba(255,210,90,.35)}[data-theme=dark] .hs-d i.on{background:#FFD25A}
+/* ظاهر جذاب‌تر کادرها و رنگ‌بندی اسلایدر اول */
+.gc:before{content:"";position:absolute;top:0;right:0;width:54px;height:54px;background:radial-gradient(circle at 100% 0,rgba(var(--ar),.42),transparent 70%);pointer-events:none}
+.gc:after{content:"";position:absolute;left:8px;right:8px;top:0;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,rgba(var(--ar),.95),transparent);pointer-events:none}
+.gc .hxs{background:linear-gradient(160deg,#FFF6CC,var(--a))}
+.gc .tx{position:relative}
+.gc b{color:#FFE08A}
+.hs-g>.gc:nth-child(6n+2){--a:#FF8A3D;--ar:255,138,61}
+.hs-g>.gc:nth-child(6n+3){--a:#8ED66F;--ar:126,200,108}
+.hs-g>.gc:nth-child(6n+4){--a:#F58AA8;--ar:240,122,154}
+.hs-g>.gc:nth-child(6n+5){--a:#6CCBF0;--ar:95,195,232}
+.hs-g>.gc:nth-child(6n+6){--a:#BB98F5;--ar:176,140,240}
+.gc.chs span:nth-child(1){--ar:246,183,43}
+.gc.chs span:nth-child(2){--ar:255,138,61}
+.gc.chs span:nth-child(3){--ar:126,200,108}
+.gc.chs span:nth-child(4){--ar:240,122,154}
+.gc.chs span:nth-child(5){--ar:95,195,232}
+.gc.chs span:nth-child(6){--ar:176,140,240}
+.hs-hd .k{display:inline-block;padding:0 14px;border-radius:99px;background:linear-gradient(90deg,rgba(246,183,43,.34),rgba(246,183,43,.12));border:1px solid rgba(246,183,43,.75);color:#FFE9A8;font-size:11px;line-height:1.7;font-weight:800}
+.hs-a .btn{background:linear-gradient(180deg,#FFE287,#F1A51A);color:#2A1608;font-weight:800;box-shadow:0 3px 8px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.6)}
+.hs-a .btn.gh2{background:rgba(255,255,255,.1);color:#FFF3D6;box-shadow:0 3px 8px rgba(0,0,0,.3)}
+/* متن پایان سایت */
+.dsg{margin-top:14px;padding-top:12px;border-top:1px dashed rgba(255,210,90,.45);text-align:center;font-size:13px;line-height:2}
+.dsg a{display:inline-block;margin-top:2px;padding:1px 16px;border-radius:99px;background:rgba(255,210,90,.16);border:1px solid rgba(255,210,90,.6);font-size:15px;font-weight:800;letter-spacing:.5px}
+
 
 /* فرم سفارش */
 .fd{display:grid;gap:2px;text-align:right}
@@ -429,6 +453,35 @@ body:has(.sbar) #ts{bottom:calc(150px + env(safe-area-inset-bottom))}
 .c3c{display:flex;justify-content:center;align-items:center;gap:12px;padding:8px 0 2px}
 .c3m{display:block;width:fit-content;margin:12px auto 0}
 
+
+/* ===== نوارهای شیشه‌ای، کارت‌های دسته‌بندی با عکس، مرتب‌سازی زبانه‌ای ===== */
+header{background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.03) 55%,rgba(255,255,255,0)),var(--hdr);-webkit-backdrop-filter:blur(18px) saturate(1.7)!important;backdrop-filter:blur(18px) saturate(1.7)!important;border-bottom:1px solid rgba(255,255,255,.32);box-shadow:0 6px 22px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.25)}
+.bn{background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.04)),var(--dock);-webkit-backdrop-filter:blur(20px) saturate(1.8)!important;backdrop-filter:blur(20px) saturate(1.8)!important;border-color:rgba(255,255,255,.32);box-shadow:0 -6px 22px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.3)}
+.gt.ph{isolation:isolate}
+.gt.ph .gbg{position:absolute;top:-6px;left:-6px;width:calc(100% + 12px);height:calc(100% + 12px);max-width:none;object-fit:cover;object-position:50% 58%;filter:blur(2.5px) saturate(1.2);z-index:0;pointer-events:none}
+.gt.ph:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;background:linear-gradient(150deg,rgba(255,255,255,.34),rgba(255,255,255,.1) 45%,rgba(255,255,255,.22));box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 0 0 1px rgba(255,255,255,.4)}
+.gt.ph:before{z-index:3;pointer-events:none}
+.gt.ph .hw,.gt.ph b,.gt.ph small{position:relative;z-index:2}
+.gt.ph b{padding:0 14px;border-radius:12px;background:rgba(255,255,255,.64);box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.gt.ph small{background:rgba(255,255,255,.72)}
+[data-theme=dark] .gt.ph b{background:rgba(34,23,15,.66)}
+[data-theme=dark] .gt.ph small{background:rgba(34,23,15,.7)}
+.srt{position:relative;z-index:16}
+.srb{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;min-width:178px;padding:7px 14px;border-radius:14px;border:1px solid var(--b);background:var(--field);color:var(--ink);font:inherit;font-size:14px;line-height:1.6;box-shadow:0 2px 8px rgba(176,90,8,.1)}
+.srb svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.srt.open .srb{border-radius:14px 14px 0 0;border-bottom-color:transparent;box-shadow:none}
+.srt.open .srb svg{transform:rotate(180deg)}
+.srm{position:absolute;top:100%;left:0;right:0;margin-top:-1px;padding:4px 6px 8px;background:#FFFBF2;border:1px solid var(--b);border-top:0;border-radius:0 0 18px 18px;box-shadow:0 14px 26px rgba(120,70,10,.2);transform-origin:top center;transform:scaleY(.4);opacity:0;visibility:hidden;transition:transform .22s cubic-bezier(.22,.8,.24,1),opacity .18s,visibility 0s .22s}
+.srm:after{content:"";display:block;width:34px;height:4px;margin:6px auto 0;border-radius:4px;background:#EBD9AE}
+.srt.open .srm{transform:scaleY(1);opacity:1;visibility:visible;transition-delay:0s}
+.srm button{display:flex;align-items:center;justify-content:space-between;width:100%;padding:8px 10px;border:0;border-radius:10px;background:transparent;color:var(--ink);font:inherit;font-size:14px;text-align:right}
+.srm button:active{background:#FFF0CC}
+.srm button.on{background:#FFF3D6;color:var(--g2);font-weight:700}
+.srm button.on:after{content:"✓"}
+[data-theme=dark] .srm{background:var(--sheet)}
+[data-theme=dark] .srm:after{background:var(--sheet-b)}
+[data-theme=dark] .srm button:active,[data-theme=dark] .srm button.on{background:var(--soft)}
+@media(prefers-reduced-motion:reduce){.srm,.srb svg{transition:none}}
 </style>
 </head>
 <body>
@@ -449,7 +502,7 @@ body:has(.sbar) #ts{bottom:calc(150px + env(safe-area-inset-bottom))}
 </header>
 <main id="app"></main>
 <footer><b>عسل باقران</b><br>بیرجند، نبش چهارراه استادیوم، نبش مفتح ۳۶<br><a href="tel:09153620784" dir="ltr">۰۹۱۵۳۶۲۰۷۸۴</a><i class="hxb"></i><a href="#/contact">تماس با ما</a><span class="fis"><a class="fi" href="tel:09153620784" aria-label="تماس تلفنی"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a><a class="fi" href="sms:09153620784" aria-label="ارسال پیامک"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></a></span>
-<div class="en"><div class="enb"><img src="images/enamad.jpg" width="110" height="110" alt="نماد اعتماد الکترونیکی" loading="lazy" onerror="this.style.display='none'"><b class="soon">به زودی</b></div></div></footer>
+<div class="dsg">برای طراحی سایت با ما تماس بگیرید:<br><a href="tel:09960062320" dir="ltr">۰۹۹۶۰۰۶۲۳۲۰</a></div><div class="en"><div class="enb"><img src="images/enamad.jpg" width="110" height="110" alt="نماد اعتماد الکترونیکی" loading="lazy" onerror="this.style.display='none'"><b class="soon">به زودی</b></div></div></footer>
 <nav class="bn" aria-label="ناوبری اصلی"><a href="#/" data-t="home"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg></span>خانه</a><a href="#/cats" data-t="cats"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg></span>دسته‌بندی</a><a href="#/cart" data-t="cart"><span class="ico" id="bi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><i id="c2"></i></span>سبد خرید</a><a href="#/fav" data-t="fav"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><i id="c3"></i></span>علاقه‌مندی‌ها</a><a href="#/orders" data-t="orders"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span>پیگیری سفارشات</a></nav><div id="ts"></div>
 <script>
 const CATS={
@@ -595,7 +648,13 @@ const FI='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" 
 function fopen(){sheet(`<h2 class="t">فیلتر محصولات</h2><label class="fd frow"><span>فقط محصولات موجود</span><input id="fa" type="checkbox" ${FLT.av?'checked':''}></label>${fd('fmn','حداقل قیمت (تومان)',0,`<input id="fmn" inputmode="numeric" placeholder="مثلاً 200000" value="${FLT.mn||''}">`)}${fd('fmx','حداکثر قیمت (تومان)',0,`<input id="fmx" inputmode="numeric" placeholder="مثلاً 1000000" value="${FLT.mx||''}">`)}<button class="add" onclick="fap()">اعمال فیلتر</button><button class="add gh" onclick="fcl()">حذف فیلترها</button>`)}
 function fap(){const n=i=>+en($(i).value.replace(/[,،\s]/g,''))||0;FLT.av=$('#fa').checked?1:0;FLT.mn=n('#fmn');FLT.mx=n('#fmx');sheet();route(1)}
 function fcl(){FLT.av=FLT.mn=FLT.mx=0;sheet();route(1)}
-const listV=(t,a,cur)=>{const f=flt(a);return `<div class="wrap"><div class="bc"><a href="#/">خانه</a> › ${t}</div>${cur?chips(cur):''}<div class="bar"><h2 class="t">${t}</h2><div class="tl"><select aria-label="مرتب‌سازی" onchange="SORT=this.value;route(1)"><option value="">مرتب‌سازی: پیش‌فرض</option><option value="a"${SORT=='a'?' selected':''}>ارزان‌ترین</option><option value="d"${SORT=='d'?' selected':''}>گران‌ترین</option></select><button class="fb2${fAct()?' on':''}" onclick="fopen()" aria-label="فیلتر محصولات">${FI}<span>فیلتر</span></button></div></div>${f.length?`<div class="grid">${srt(f).map(card).join('')}</div>`:`<p>محصولی پیدا نشد${fAct()?' (فیلتر فعال است)':''}.</p>`}</div>`};
+// مرتب‌سازی: لیست باز‌شونده‌ی زبانه‌ای
+function srtH(){const o=[['','پیش‌فرض'],['a','ارزان‌ترین'],['d','گران‌ترین']],c=o.find(x=>x[0]==SORT)||o[0];return `<div class="srt" id="srt"><button class="srb" type="button" onclick="srtT(event)" aria-haspopup="listbox" aria-expanded="false" aria-label="مرتب‌سازی"><span>${SORT?c[1]:'مرتب‌سازی: پیش‌فرض'}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="srm" role="listbox">${o.map(x=>`<button type="button" role="option" class="${x[0]==SORT?'on':''}" aria-selected="${x[0]==SORT}" onclick="SORT='${x[0]}';route(1)">${x[1]}</button>`).join('')}</div></div>`}
+function srtT(e){e.stopPropagation();const w=document.getElementById('srt'),o=w.classList.toggle('open');w.querySelector('.srb').setAttribute('aria-expanded',o)}
+function srtX(){const w=document.getElementById('srt');if(w&&w.classList.contains('open')){w.classList.remove('open');w.querySelector('.srb').setAttribute('aria-expanded','false')}}
+document.addEventListener('click',e=>{const w=document.getElementById('srt');if(w&&!w.contains(e.target))srtX()});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')srtX()});
+const listV=(t,a,cur)=>{const f=flt(a);return `<div class="wrap"><div class="bc"><a href="#/">خانه</a> › ${t}</div>${cur?chips(cur):''}<div class="bar"><h2 class="t">${t}</h2><div class="tl">${srtH()}<button class="fb2${fAct()?' on':''}" onclick="fopen()" aria-label="فیلتر محصولات">${FI}<span>فیلتر</span></button></div></div>${f.length?`<div class="grid">${srt(f).map(card).join('')}</div>`:`<p>محصولی پیدا نشد${fAct()?' (فیلتر فعال است)':''}.</p>`}</div>`};
 function prodV(id){const p=P.find(x=>x.id==id);if(!p)return homeV();const C=CATS[p.c];
 return `<div class="wrap"><div class="bc"><a href="#/">خانه</a> › <a href="#/c/${p.c}">${C.n}</a> › ${p.n}</div>
 <div class="pg"><div class="pim"><div class="im">${img(p)}</div><button class="hb${FAV.includes(p.id)?' on':''}" data-f="${p.id}" onclick="fav('${p.id}',event)" aria-label="علاقه‌مندی">${HEART}</button></div>
@@ -684,7 +743,8 @@ const props=p=>{const r=[...new Set(ings(p).flatMap(k=>D[k][1]))];return(r.lengt
 const USE={honey:'عسل را در آب بالای ۴۰ درجه حل نکنید. برای کودکان زیر یک سال مناسب نیست. در جای خنک و دور از نور نگه دارید؛ بلوری‌شدن عسل طبیعی عیب نیست.',ardeh:'با شیره یا عسل روی نان صبحانه، یا در شیرینی و غذاهای سنتی. در جای خنک نگه دارید و قبل از مصرف هم بزنید. در صورت حساسیت به کنجد یا بادام‌زمینی مصرف نکنید.',arq:'روزانه ۱ لیوان کوچک (۵۰ تا ۱۰۰ میلی‌لیتر)، ساده یا همراه عسل و آب خنک. زنان باردار و شیرده و بیماران قبل از مصرف با پزشک مشورت کنند. در جای خنک و دور از نور نگه دارید.',oil:'برای سالاد و پخت‌وپز؛ در ظرف دربسته، دور از نور و گرما نگه دارید.',vin:'برای سالاد، ترشی و شربت‌های سنتی؛ رقیق کنید و مستقیم ننوشید. در جای خنک نگه دارید.'};
 const DESC=p=>`<p>${p.n} از محصولات فروشگاه عسل باقران بیرجند است. ${CATS[p.c].t}</p>`+ings(p).map(k=>`<p><b>${k}:</b> ${D[k][0]}.</p>`).join('');
 const pd=s=>String(s).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
-const catsV=()=>`<div class="wrap cg"><div class="sh"><h2>دسته‌بندی‌ها</h2></div><div class="cgrid">${Object.keys(CATS).map(k=>`<a class="gt" href="#/c/${k}"><span class="hw"><span class="hx">${CATS[k].e}</span></span><b>${CATS[k].n}</b><small>${fa(P.filter(p=>p.c==k).length)} محصول</small></a>`).join('')}</div></div>`;
+const CATBG={honey:'h22',ardeh:'a1',arq:'q3',oil:'o2',vin:'v3'}; // عکس زمینه‌ی کارت هر دسته (یکی از محصولات همان دسته)
+const catsV=()=>`<div class="wrap cg"><div class="sh"><h2>دسته‌بندی‌ها</h2></div><div class="cgrid">${Object.keys(CATS).map(k=>`<a class="gt ph" href="#/c/${k}"><img class="gbg" src="${CM(CATBG[k]).u}" alt="" aria-hidden="true" draggable="false"><span class="hw"><span class="hx">${CATS[k].e}</span></span><b>${CATS[k].n}</b><small>${fa(P.filter(p=>p.c==k).length)} محصول</small></a>`).join('')}</div></div>`;
 let orders=[],CUR='';try{orders=JSON.parse(localStorage.getItem('ord')||'[]')}catch(e){}
 const ordV=()=>`<div class="wrap"><div class="bc"><a href="#/">خانه</a> › پیگیری سفارشات</div><h2 class="t" style="margin-bottom:14px">پیگیری سفارشات</h2>${orders.length?orders.map((o,i)=>`<div class="cr"><div class="nm">کد ${pd(o.code)}<br><small style="font-weight:400;color:var(--m)">${o.d} · ${fa(o.sum)} تومان</small></div><button style="width:auto;padding:0 12px" onclick="invoice(orders[${i}])">فاکتور</button></div>`).join(''):'<p>هنوز سفارشی ثبت نشده است.</p>'}</div>`;
 function sheet(h){let e=$('#md');if(!e){e=document.createElement('div');e.id='md';document.body.append(e)}e.innerHTML=h?`<div class="ov" onclick="sheet()"><div class="sh2" onclick="event.stopPropagation()">${h}<button class="add x" onclick="sheet()">بستن</button></div></div>`:''}
