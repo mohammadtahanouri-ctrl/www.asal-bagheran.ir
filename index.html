@@ -168,7 +168,6 @@ footer{background:var(--foot);color:#FFE9A8;margin-top:50px;padding:28px 16px;fo
 @media(max-width:900px){.pg{grid-template-columns:1fr}.buy{position:static}.cb,.mn{display:none}}
 @media(min-width:901px){.ov{align-items:center}.sh2{border-radius:26px}.bn{display:none}body{padding-bottom:0}#ts{bottom:20px}}
 
-#pg{position:fixed;top:0;right:0;height:3px;width:0;z-index:70;background:linear-gradient(270deg,#FFD25A,#E9A21B,#B8620A)}
 .rv{max-width:760px;margin:26px auto}.rv .it{background:var(--glass);border:1px solid var(--glass-b);border-radius:16px;padding:10px 14px;margin:8px 0}
 .stars{color:#E9A21B;letter-spacing:2px;font-size:18px}.rv input,.rv textarea,.fm input,.fm select,.fm textarea{width:100%;padding:9px 12px;margin:4px 0;border-radius:12px;border:1px solid var(--b);background:var(--field);color:var(--ink);font:inherit;text-align:center}
 .rs{direction:ltr;display:inline-flex;flex-direction:row-reverse}.rs button{background:none;border:0;font-size:28px;color:#bbb;padding:0 2px}.rs button.on,.rs button:hover,.rs button:hover~button{color:#E9A21B}
@@ -246,9 +245,9 @@ button:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:none}
 *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 html,body{max-width:100%}body{overflow-x:clip}
 /* رنگ روز (پیش‌فرض): کرم عسلی */
-:root,:root[data-theme=light]{--c:#FFFCF6;--ink:#3A2210;--m:#7D6347;--g2:#B05A08;--b:#EFD9A0;
---glass:#FFFFFF;--glass-b:#F3E3BE;--glass-sh:0 6px 20px rgba(176,90,8,.10);--gl:linear-gradient(145deg,#FFFFFF,#FFF3D2);
---soft:#FFF0CC;--field:#FFFFFF;--solid:#FFFFFF;--hdr:rgba(58,34,16,.72);--dock:rgba(58,34,16,.72);--sheet:#FFFFFF;--sheet-b:#F3E3BE;
+:root,:root[data-theme=light]{--c:#F7F4EC;--ink:#3A2210;--m:#7D6347;--g2:#B05A08;--b:#EFD9A0;
+--glass:#FFFDF9;--glass-b:#EEE2C8;--glass-sh:0 6px 20px rgba(176,90,8,.10);--gl:linear-gradient(145deg,#FFFDF9,#FBF1DA);
+--soft:#FBF0D4;--field:#FFFDF9;--solid:#FFFDF9;--hdr:rgba(58,34,16,.72);--dock:rgba(58,34,16,.72);--sheet:#FFFDF9;--sheet-b:#EEE2C8;
 --btn:#3A2210;--btn-t:#FFE9A8;--foot:#3A2210;--toast:#3A2210}
 /* رنگ شب: قهوه‌ای عمیق با طلایی */
 :root[data-theme=dark]{--c:#22170F;--ink:#F8ECD2;--m:#CDB58E;--g2:#F2B544;--b:#4A3822;
@@ -551,14 +550,11 @@ body:not(.hm) footer{display:none}
 [data-theme=dark] .sale-h h2{color:#FFE9A8;text-shadow:none}
 [data-theme=dark] .sale:before{opacity:.25}
 @media(prefers-reduced-motion:reduce){.sale:before,.sale:after,.sale-h em{animation:none}}
-.aura:before,.aura:after{content:"";position:absolute;pointer-events:none}
-.aura:before{top:-25%;bottom:-25%;left:0;width:45%;background:linear-gradient(100deg,transparent 0%,rgba(255,222,120,.42) 50%,transparent 100%);transform:translateX(-140%) skewX(-18deg);animation:aub 11s ease-in-out infinite;will-change:transform}
+.aura:after{content:"";position:absolute;pointer-events:none}
 .aura:after{width:34vmax;height:34vmax;border-radius:50%;left:-20vmax;top:12%;background:radial-gradient(circle,rgba(255,214,96,.38),transparent 68%);opacity:0;animation:auo 17s ease-in-out infinite;will-change:transform}
-@keyframes aub{0%{transform:translateX(-140%) skewX(-18deg)}35%,100%{transform:translateX(330%) skewX(-18deg)}}
 @keyframes auo{0%{transform:translate(0,0);opacity:0}10%{opacity:1}50%{transform:translate(135vw,45vh);opacity:.9}90%{opacity:0}100%{transform:translate(160vw,20vh);opacity:0}}
-[data-theme=dark] .aura:before{background:linear-gradient(100deg,transparent,rgba(255,200,80,.16) 50%,transparent)}
 [data-theme=dark] .aura:after{background:radial-gradient(circle,rgba(255,190,70,.2),transparent 68%)}
-@media(prefers-reduced-motion:reduce){.aura:before,.aura:after{animation:none;opacity:0}}
+@media(prefers-reduced-motion:reduce){.aura:after{animation:none;opacity:0}}
 .im{position:relative}
 .im img,.c3i img{transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .35s}
 .im:after{content:"";position:absolute;top:0;bottom:0;left:-80%;width:45%;z-index:2;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);transition:left .8s}
@@ -574,14 +570,14 @@ body:not(.hm) footer{display:none}
 :root,:root[data-theme=light]{--hdr:rgba(58,34,16,.95);--dock:rgba(58,34,16,.95);--glass-sh:0 3px 10px rgba(176,90,8,.12)}
 :root[data-theme=dark]{--hdr:rgba(36,23,9,.96);--dock:rgba(36,23,9,.96);--glass-sh:0 3px 8px rgba(0,0,0,.35)}
 header,.bn{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-#pg{width:100%;transform:scaleX(0);transform-origin:100% 50%;will-change:transform}
 .aura{contain:strict}
 body:not(.hm) .aura:after{display:none}
 .sale:before{inset:-100px -56px;animation:salehx2 40s linear infinite;will-change:transform}
 @keyframes salehx2{to{transform:translate3d(-56px,100px,0)}}
 @keyframes bg{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
 @keyframes br{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
-body.scr .aura i,body.scr .aura:before,body.scr .aura:after,body.scr .sale:before,body.scr .sale:after,body.scr .sale-h em,body.scr .ht,body.scr .sk i,body.scr .bz,body.scr .bz .wg,body.scr .rd .pn,body.scr .rd .car{animation-play-state:paused}
+body.scr .aura i,body.scr .aura:after,body.scr .sale:before,body.scr .sale:after,body.scr .sale-h em,body.scr .ht,body.scr .sk i,body.scr .bz,body.scr .bz .wg,body.scr .rd .pn,body.scr .rd .car{animation-play-state:paused}
+.c3a{display:block;width:100%;height:100%;-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 </style>
 </head>
 <body>
@@ -693,7 +689,7 @@ const row=k=>{const L=P.filter(p=>p.c==k);return `<div class="sh"><h2>${CATS[k].
 
 const CAR={ardeh:['a1','a2','a8','a9'],honey:['h27','h22','h17','h2','h5'],oil:['o2','o4','o3','o1'],arq:['q3','q15','q1','q20'],vin:['v3','v2','v6','v1']}; // دسته ← شناسه محصولات اسلایدر (۴ تا ۵ مورد)؛ عکس هر محصول در CIM
 const C3S=[];let C3B=0;
-const car3=k=>{const L=CAR[k].map(id=>P.find(x=>x.id==id));return `<section class="c3" data-k="${k}"><div class="sh"><h2>${CATS[k].e} ${CATS[k].n}</h2><a href="#/c/${k}">مشاهده همه</a></div><div class="c3b"><div class="c3s" tabindex="0" aria-roledescription="carousel" aria-label="${CATS[k].n}"><div class="c3r">${L.map(p=>`<div class="c3i" role="group" aria-label="${esc(p.n)}"><img decoding="async" src="${CM(p.id).u}" width="${CM(p.id).w}" height="${CM(p.id).h}" alt="${esc(p.n)}" draggable="false"></div>`).join('')}</div></div><div class="c3p"></div><div class="c3c"><button class="ar c3nx" aria-label="بعدی">›</button><div class="hs-d c3d">${L.map(()=>`<i></i>`).join('')}</div><button class="ar c3pv" aria-label="قبلی">‹</button></div><a class="btn c3m" href="#/c/${k}">دیدن همه محصولات (${fa(P.filter(p=>p.c==k).length)})</a></div></section>`};
+const car3=k=>{const L=CAR[k].map(id=>P.find(x=>x.id==id));return `<section class="c3" data-k="${k}"><div class="sh"><h2>${CATS[k].e} ${CATS[k].n}</h2><a href="#/c/${k}">مشاهده همه</a></div><div class="c3b"><div class="c3s" tabindex="0" aria-roledescription="carousel" aria-label="${CATS[k].n}"><div class="c3r">${L.map(p=>`<div class="c3i" role="group" aria-label="${esc(p.n)}"><a class="c3a" href="#/p/${p.id}" draggable="false" aria-label="${esc(p.n)}"><img decoding="async" src="${CM(p.id).u}" width="${CM(p.id).w}" height="${CM(p.id).h}" alt="${esc(p.n)}" draggable="false"></a></div>`).join('')}</div></div><div class="c3p"></div><div class="c3c"><button class="ar c3nx" aria-label="بعدی">›</button><div class="hs-d c3d">${L.map(()=>`<i></i>`).join('')}</div><button class="ar c3pv" aria-label="قبلی">‹</button></div><a class="btn c3m" href="#/c/${k}">دیدن همه محصولات (${fa(P.filter(p=>p.c==k).length)})</a></div></section>`};
 const c3k=c=>{if(!c.raf)c.raf=requestAnimationFrame(()=>c3t(c))};
 function c3t(c){c.raf=0;if(!c.dn){c.pos+=(c.tg-c.pos)*.14;if(Math.abs(c.tg-c.pos)<.003)c.pos=c.tg}c3r(c);if(c.dn||c.pos!==c.tg)c3k(c)}
 function c3go(c,i){let d=((i-c.tg)%c.N+c.N)%c.N;if(d>c.N/2)d-=c.N;c.tg+=d;c3k(c)}
@@ -711,7 +707,7 @@ function c3init(){C3S.forEach(c=>c.io&&c.io.disconnect());C3S.length=0;
   const L=CAR[sec.dataset.k].map(id=>P.find(x=>x.id==id)),s=sec.querySelector('.c3s');
   const c={s,L,N:L.length,st:360/L.length,pos:0,tg:0,raf:0,dn:0,mv:0,sx:0,sp:0,auto:1,vis:1,near:-1,it:[...sec.querySelectorAll('.c3i')],p:sec.querySelector('.c3p'),d:[...sec.querySelectorAll('.c3d i')]};
   C3S.push(c);
-  c.it.forEach((e,i)=>e.onclick=()=>{if(c.mv)return;if(i==c.near){const h='#/p/'+L[i].id;if(RDM())location.hash=h;else setTimeout(()=>{location.hash=h},420)}else{c.auto=0;c3go(c,i)}});
+  c.it.forEach((e,i)=>e.onclick=ev=>{ev.preventDefault();if(c.mv)return;c.auto=0;const h='#/p/'+L[i].id;if(RDM())location.hash=h;else setTimeout(()=>{location.hash=h},420)});
   sec.querySelector('.c3nx').onclick=()=>c3step(c,1);sec.querySelector('.c3pv').onclick=()=>c3step(c,-1);
   c.d.forEach((e,i)=>e.onclick=()=>{c.auto=0;c3go(c,i)});
   s.onpointerdown=e=>{c.dn=1;c.mv=0;c.sx=e.clientX;c.sp=c.pos;c.auto=0;c3k(c)};
@@ -764,7 +760,7 @@ ${sbarH(p)}
 ${rvV(p.id)}<div class="sh"><h2>محصولات مشابه</h2></div><div class="grid">${P.filter(x=>x.c==p.c&&x.id!=id).slice(0,4).map(card).join('')}</div></div>`}
 
 function cartV(){const L=Object.entries(cart);let sum=0;
- const rows=L.map(([id,q])=>{const p=P.find(x=>x.id==pid(id)),w=wt(id),u=pr(p,w);sum+=u*q;return `<div class="cr"><div class="im">${img(p)}</div><a class="nm" href="#/p/${p.id}">${p.n}${WL(p,w)}<br><small style="font-weight:400;color:var(--m)">${fa(u*q)} تومان</small></a><button onclick="chg('${id}',-1)" aria-label="کم">${q>1?'−':TRASH}</button><b>${fa(q)}</b><button onclick="chg('${id}',1)" aria-label="زیاد">+</button></div>`}).join('');
+ const rows=L.map(([id,q])=>{const p=P.find(x=>x.id==pid(id)),w=wt(id),u=pr(p,w);sum+=u*q;return `<div class="cr"><a class="im" href="#/p/${p.id}" aria-label="${esc(p.n)}">${img(p)}</a><a class="nm" href="#/p/${p.id}">${p.n}${WL(p,w)}<br><small style="font-weight:400;color:var(--m)">${fa(u*q)} تومان</small></a><button onclick="chg('${id}',-1)" aria-label="کم">${q>1?'−':TRASH}</button><b>${fa(q)}</b><button onclick="chg('${id}',1)" aria-label="زیاد">+</button></div>`}).join('');
  return `<div class="wrap"><div class="bc"><a href="#/">خانه</a> › سبد خرید</div><h2 class="t" style="margin-bottom:14px">سبد خرید</h2>${L.length?rows+`<div class="sum"><span>جمع کل: ${fa(sum)} تومان</span><small class="note">با تخفیف‌های اعمال‌شده</small><button class="btn" onclick="order()">ثبت سفارش</button></div>`:'<p>سبد خرید شما خالی است. از دسته‌بندی‌ها محصول اضافه کنید.</p><br><a class="btn" href="#/">رفتن به فروشگاه</a>'}</div>`}
 
 function route(keep){clearInterval(HT);const [,k,a]=hh().split('/');let v;
@@ -949,7 +945,7 @@ function hsl(d,to,au){const n=document.querySelectorAll('.hs-s').length;HI=to!==
 function hsr(){const S=document.querySelectorAll('.hs-s'),n=S.length;S.forEach((e,i)=>{let o=((i-HI)%n+n)%n;if(o>n/2)o-=n;const a=Math.abs(o),sm=.64;e.style.transform=`translateX(${-o*sm*100}%) translateZ(${-a*50}px) rotateY(${o*22}deg)`;e.style.opacity=a>1?0:1-a*.5;e.style.visibility=a>1?'hidden':'visible';e.style.zIndex=9-a;e.style.pointerEvents=o?'none':'auto';e.setAttribute('aria-hidden',o?'true':'false')});document.querySelectorAll('.hs-d i').forEach((e,i)=>e.classList.toggle('on',i==HI))}
 (()=>{let x0=null;var y0=0;document.addEventListener('pointerdown',e=>{if(e.target.closest('#hs')){x0=e.clientX;y0=e.clientY;HP=1}});document.addEventListener('pointerup',e=>{HP=0;if(x0===null)return;if(HT)hsA();const dx=e.clientX-x0,dy=e.clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.3)hsl(dx>0?1:-1)});document.addEventListener('pointercancel',()=>{HP=0;x0=null;if(HT)hsA()});
 document.addEventListener('keydown',e=>{if(e.target.id=='hs'){if(e.key=='ArrowLeft')hsl(1);if(e.key=='ArrowRight')hsl(-1)}});
- document.body.insertAdjacentHTML('afterbegin','<div id="pg"></div>');const g=$('#pg');let t=0,sc=0;const up=()=>{t=0;const h=document.documentElement;g.style.transform='scaleX('+Math.max(0,Math.min(1,scrollY/Math.max(1,h.scrollHeight-innerHeight)))+')'};addEventListener('scroll',()=>{if(!t)t=requestAnimationFrame(up);if(!sc)document.body.classList.add('scr');clearTimeout(sc);sc=setTimeout(()=>{sc=0;document.body.classList.remove('scr')},160)},{passive:true})})();
+ let sc=0;addEventListener('scroll',()=>{if(!sc)document.body.classList.add('scr');clearTimeout(sc);sc=setTimeout(()=>{sc=0;document.body.classList.remove('scr')},160)},{passive:true})})();
 const DISC=.15,HALF=.5,FIXW={h27:10,h34:30,h35:30},FIXP={h27:1200000}; // HALF = ضریب قیمت ۵۰۰ گرم نسبت به ۱۰۰۰ گرم؛ DISC = تخفیف همه‌ی محصولات؛ FIXP = قیمت ثابت (قبل از تخفیف) ظرف ژل رویال
 const SALE={h1:.25,h16:.25,h20:.25,a1:.25,v1:.25,v2:.25}; // فروش ویژه: شناسه ← درصد تخفیف
 const OOS=[]; // شناسه‌ی محصولات ناموجود، مثل ['h8','a3']
