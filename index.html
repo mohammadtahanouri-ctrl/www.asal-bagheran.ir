@@ -599,7 +599,9 @@ body.scr .aura i,body.scr .aura:after,body.scr .sale:before,body.scr .sale-h em,
 
 /* ===== v6: روان‌سازی اسلایدر بالای سایت ===== */
 .hs-s,.hs-s.c0,.hs-s.c1{transition:none!important}
-.hs-s:after{transition:none!important;opacity:var(--ov,0)!important}
+.hs-s:after{display:none!important}
+.hs-v{position:absolute;inset:0;z-index:6;pointer-events:none;background:var(--c,#241309);opacity:0;will-change:opacity}
+.hs{perspective:none}.hs-s{box-shadow:0 6px 14px rgba(0,0,0,.32);backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .hs.off *{animation-play-state:paused!important}
 .c3i{will-change:auto}.c3s.c3v .c3i{will-change:transform,opacity}
 @supports (width:1cqw){.rd{container-type:inline-size}.rd .car{left:0;animation-name:drv2}@keyframes drv2{from{transform:translateX(0)}to{transform:translateX(calc(100cqw - 56px))}}}
@@ -1010,7 +1012,7 @@ function hst(n){
  HRAF=0;const dt=Math.min(.05,Math.max(.001,(n-(HTT||n-16))/1000));HTT=n;
  if(!HDN){
   if(RDM()){HPOS=HG;HV=0}
-  else{HV+=((HG-HPOS)*170-HV*26)*dt;HPOS+=HV*dt;if(Math.abs(HG-HPOS)<.0008&&Math.abs(HV)<.004){HPOS=HG;HV=0}}
+  else{HV+=((HG-HPOS)*330-HV*35)*dt;HPOS+=HV*dt;if(Math.abs(HG-HPOS)<.0008&&Math.abs(HV)<.004){HPOS=HG;HV=0}}
  }
  hsd();
  if(HDN||HPOS!==HG||HV)hsk();else HTT=0
@@ -1021,10 +1023,10 @@ function hsd(){
  S.forEach((e,i)=>{let o=((i-HPOS)%n+n)%n;if(o>n/2)o-=n;const a=Math.abs(o);
   if(a>1.56){if(e._v!==0){e.style.visibility='hidden';e._v=0}return}
   if(e._v!==1){e.style.visibility='visible';e._v=1}
-  e.style.transform=`translateX(${-o*.64*100}%) translateZ(${-a*50}px) rotateY(${o*22}deg)`;
+  e.style.transform=`translate3d(${(-o*66).toFixed(3)}%,0,0) scale(${(1-Math.min(a,1.6)*.09).toFixed(4)})`;
   e.style.zIndex=Math.round(60-a*20);
-  e.style.opacity=a<=1?1:Math.max(0,1-(a-1)*1.8).toFixed(3);
-  e.style.setProperty('--ov',Math.min(1,a*.5).toFixed(3));
+  if(!e._ov){e._ov=document.createElement('i');e._ov.className='hs-v';e.appendChild(e._ov)}
+  e._ov.style.opacity=Math.min(.78,a*.42).toFixed(3);
   const f=a<.5;if(e._f!==f){e._f=f;e.style.pointerEvents=f?'auto':'none';e.setAttribute('aria-hidden',f?'false':'true')}
  });
  if(HDN){const c=((Math.round(HPOS)%n)+n)%n;if(c!==HI)hsDots(c)}
