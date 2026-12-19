@@ -598,6 +598,7 @@ body.scr .aura i,body.scr .aura:after,body.scr .sale:before,body.scr .sale-h em,
 .hs-s[aria-hidden=true] .bz,.hs-s[aria-hidden=true] .bz .wg,.hs-s[aria-hidden=true] .rd .car,.hs-s[aria-hidden=true] .rd .pn{animation:none}
 
 /* ===== v6: روان‌سازی اسلایدر بالای سایت ===== */
+#app,.wrap,#app>*{min-width:0;max-width:100%}
 .hs-s,.hs-s.c0,.hs-s.c1{transition:none!important}
 .hs-s:after{display:none!important}
 .hs-v{position:absolute;inset:0;z-index:6;pointer-events:none;background:var(--c,#241309);opacity:0;will-change:opacity}
@@ -817,7 +818,7 @@ return `<div class="wrap"><div class="bc"><a href="#/">خانه</a> › <a href=
 <div><h1>${p.n}</h1><div class="chips">${props(p).slice(0,4).map(x=>`<span>${x}</span>`).join('')}</div>
 <div class="dcard"><h2>توضیحات</h2><div id="dtx" class="dtx">${DESC(p)}</div><div id="dmx" hidden><h2>خواص و ویژگی‌ها</h2><ul style="padding-right:20px">${props(p).map(x=>`<li>${x}</li>`).join('')}</ul><h2>طرز مصرف و نگهداری</h2><p>${USE[p.c]}</p><p class="note">اطلاعات خواص بر پایه باورهای سنتی است و جایگزین مشاوره پزشک نیست.</p></div><button class="mbtn" onclick="tgm(this)">بیشتر ▾</button></div><div class="pmeta">${skH(p,1)}<button class="add gh" onclick="shr()">اشتراک‌گذاری محصول</button><p class="note">🏪 فروشگاه حضوری در بیرجند · 📦 ارسال به سراسر ایران</p></div></div></div>
 ${sbarH(p)}
-${rvV(p.id)}<div class="sh"><h2>محصولات مشابه</h2></div><div class="grid">${P.filter(x=>x.c==p.c&&x.id!=id).slice(0,4).map(card).join('')}</div></div>`}
+${rvV(p.id)}<div class="sh"><h2>محصولات مشابه</h2></div><div class="rw"><div class="rowx">${P.filter(x=>x.c==p.c&&x.id!=id).slice(0,10).map(card).join('')}</div></div></div>`}
 
 function cartV(){const L=Object.entries(cart);let sum=0;
  const rows=L.map(([id,q])=>{const p=P.find(x=>x.id==pid(id)),w=wt(id),u=pr(p,w);sum+=u*q;return `<div class="cr"><a class="im" href="#/p/${p.id}" aria-label="${esc(p.n)}">${img(p)}</a><a class="nm" href="#/p/${p.id}">${p.n}${WL(p,w)}<br><small style="font-weight:400;color:var(--m)">${fa(u*q)} تومان</small></a><button onclick="chg('${id}',-1)" aria-label="کم">${q>1?'−':TRASH}</button><b>${fa(q)}</b><button onclick="chg('${id}',1)" aria-label="زیاد">+</button></div>`}).join('');
